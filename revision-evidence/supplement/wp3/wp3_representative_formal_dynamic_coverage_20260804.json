@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "evidence_kind": "same_seed_representative_formal_run_dynamic_coverage_pair",
+  "design": {
+    "seed": 9435,
+    "initial_population": 50,
+    "strategy_budget": 52,
+    "post_initial_evolution_slots": 2,
+    "arms": [
+      "full",
+      "no_decoder"
+    ],
+    "processes": [
+      "generator",
+      "harness"
+    ]
+  },
+  "rows": [
+    {
+      "arm": "full",
+      "process": "generator",
+      "seed": 9435,
+      "initial_population": 50,
+      "strategy_budget": 52,
+      "files": 14,
+      "statements": 2556,
+      "covered_statements": 1865,
+      "statement_percent": 72.9656,
+      "branches": 981,
+      "covered_branches": 611,
+      "run_duration_seconds": 1694.904355,
+      "raw_data_sha256": "1e63e9fc497e6798150147c2a56f1ddeab9104a1691c6828374538cfed20bab3"
+    },
+    {
+      "arm": "full",
+      "process": "harness",
+      "seed": 9435,
+      "initial_population": 50,
+      "strategy_budget": 52,
+      "files": 16,
+      "statements": 2242,
+      "covered_statements": 1578,
+      "statement_percent": 70.3836,
+      "branches": 731,
+      "covered_branches": 416,
+      "run_duration_seconds": 1694.904355,
+      "raw_data_sha256": "9989b4ef1b77673cf83b03badbd901c76bcac29b1c1e0bbc74dc760f2b3e16a9"
+    },
+    {
+      "arm": "no_decoder",
+      "process": "generator",
+      "seed": 9435,
+      "initial_population": 50,
+      "strategy_budget": 52,
+      "files": 14,
+      "statements": 2556,
+      "covered_statements": 1384,
+      "statement_percent": 54.1471,
+      "branches": 981,
+      "covered_branches": 416,
+      "run_duration_seconds": 1590.345992,
+      "raw_data_sha256": "1048b7cbfb1d0d29fba41e226c723d08d302e3205e8bc0f8cbb44b825be02c80"
+    },
+    {
+      "arm": "no_decoder",
+      "process": "harness",
+      "seed": 9435,
+      "initial_population": 50,
+      "strategy_budget": 52,
+      "files": 16,
+      "statements": 2242,
+      "covered_statements": 1577,
+      "statement_percent": 70.339,
+      "branches": 731,
+      "covered_branches": 414,
+      "run_duration_seconds": 1590.345992,
+      "raw_data_sha256": "90d51ac243a0fb8983387a5f09f01419e526f3702b77a1fb5fdd2f5cee2bd6fb"
+    }
+  ],
+  "decoder_module_rows": [
+    {
+      "arm": "full",
+      "module": "decoder_runtime.py",
+      "statements": 24,
+      "covered_statements": 11,
+      "statement_percent": 45.8333,
+      "branches": 4,
+      "covered_branches": 1,
+      "branch_percent": 25.0,
+      "raw_data_sha256": "90c7a0c77476a059e3cddfcc968f702f2d3aa0b34f6839a314a1d397f889c7d7"
+    },
+    {
+      "arm": "full",
+      "module": "floodlight_parser.py",
+      "statements": 130,
+      "covered_statements": 119,
+      "statement_percent": 91.5385,
+      "branches": 40,
+      "covered_branches": 35,
+      "branch_percent": 87.5,
+      "raw_data_sha256": "90c7a0c77476a059e3cddfcc968f702f2d3aa0b34f6839a314a1d397f889c7d7"
+    },
+    {
+      "arm": "full",
+      "module": "onos_parser.py",
+      "statements": 129,
+      "covered_statements": 118,
+      "statement_percent": 91.4729,
+      "branches": 40,
+      "covered_branches": 35,
+      "branch_percent": 87.5,
+      "raw_data_sha256": "90c7a0c77476a059e3cddfcc968f702f2d3aa0b34f6839a314a1d397f889c7d7"
+    },
+    {
+      "arm": "full",
+      "module": "odl_parser.py",
+      "statements": 131,
+      "covered_statements": 123,
+      "statement_percent": 93.8931,
+      "branches": 40,
+      "covered_branches": 36,
+      "branch_percent": 90.0,
+      "raw_data_sha256": "90c7a0c77476a059e3cddfcc968f702f2d3aa0b34f6839a314a1d397f889c7d7"
+    },
+    {
+      "arm": "full",
+      "module": "ryu_parser.py",
+      "statements": 149,
+      "covered_statements": 115,
+      "statement_percent": 77.1812,
+      "branches": 38,
+      "covered_branches": 31,
+      "branch_percent": 81.5789,
+      "raw_data_sha256": "90c7a0c77476a059e3cddfcc968f702f2d3aa0b34f6839a314a1d397f889c7d7"
+    },
+    {
+      "arm": "no_decoder",
+      "module": "decoder_runtime.py",
+      "statements": 24,
+      "covered_statements": 5,
+      "statement_percent": 20.8333,
+      "branches": 4,
+      "covered_branches": 0,
+      "branch_percent": 0.0,
+      "raw_data_sha256": "f32b7c9a0abf04f177b669eea05a54ebd99637b6b9991a292a1aedc1d3835fa6"
+    },
+    {
+      "arm": "no_decoder",
+      "module": "floodlight_parser.py",
+      "statements": 130,
+      "covered_statements": 22,
+      "statement_percent": 16.9231,
+      "branches": 40,
+      "covered_branches": 0,
+      "branch_percent": 0.0,
+      "raw_data_sha256": "f32b7c9a0abf04f177b669eea05a54ebd99637b6b9991a292a1aedc1d3835fa6"
+    },
+    {
+      "arm": "no_decoder",
+      "module": "onos_parser.py",
+      "statements": 129,
+      "covered_statements": 22,
+      "statement_percent": 17.0543,
+      "branches": 40,
+      "covered_branches": 0,
+      "branch_percent": 0.0,
+      "raw_data_sha256": "f32b7c9a0abf04f177b669eea05a54ebd99637b6b9991a292a1aedc1d3835fa6"
+    },
+    {
+      "arm": "no_decoder",
+      "module": "odl_parser.py",
+      "statements": 131,
+      "covered_statements": 22,
+      "statement_percent": 16.7939,
+      "branches": 40,
+      "covered_branches": 0,
+      "branch_percent": 0.0,
+      "raw_data_sha256": "f32b7c9a0abf04f177b669eea05a54ebd99637b6b9991a292a1aedc1d3835fa6"
+    },
+    {
+      "arm": "no_decoder",
+      "module": "ryu_parser.py",
+      "statements": 149,
+      "covered_statements": 26,
+      "statement_percent": 17.4497,
+      "branches": 38,
+      "covered_branches": 0,
+      "branch_percent": 0.0,
+      "raw_data_sha256": "f32b7c9a0abf04f177b669eea05a54ebd99637b6b9991a292a1aedc1d3835fa6"
+    }
+  ],
+  "limitations": [
+    "This is one same-seed reduced-budget representative pair, not the 30-seed WP3 campaign.",
+    "Coverage records Python generator and harness processes only; Java controller and kernel/OVS code are outside the denominator.",
+    "Generator and harness denominators are intentionally separate and must not be averaged as if they were one module.",
+    "Instrumentation overhead means these runs must not replace uninstrumented timing results."
+  ],
+  "authority": {
+    "full_run": "revision/runs/wp3-representative-coverage-full-seed-9435-r6",
+    "no_decoder_run": "revision/runs/wp3-representative-coverage-nodecoder-seed-9435-r6",
+    "separate_denominators": true,
+    "not_30_seed_campaign_coverage": true,
+    "not_unit_suite_coverage": true
+  }
+}

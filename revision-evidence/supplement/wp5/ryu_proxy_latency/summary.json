@@ -1,0 +1,106 @@
+{
+  "aggregate_rtt_summary": {
+    "direct": {
+      "max_ms": 2.03022,
+      "mean_ms": 0.22003311583333332,
+      "min_ms": 0.1212,
+      "n": 2400,
+      "p50_ms": 0.188222,
+      "p95_ms": 0.4049217000000002,
+      "p99_ms": 0.5854087500000007,
+      "stdev_ms": 0.10638693229610247
+    },
+    "proxy": {
+      "max_ms": 48.533723,
+      "mean_ms": 11.127404418333334,
+      "min_ms": 8.292062,
+      "n": 2400,
+      "p50_ms": 11.0497115,
+      "p95_ms": 11.435933250000001,
+      "p99_ms": 11.879687010000001,
+      "stdev_ms": 1.2563329346310896
+    }
+  },
+  "aggregate_unpaired_percentile_difference_ms": {
+    "p50": 10.861489500000001,
+    "p95": 11.03101155,
+    "p99": 11.29427826
+  },
+  "analysis_unit": "batch",
+  "completed_utc": "2026-08-04T14:23:35Z",
+  "configuration": {
+    "batches": 20,
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260805,
+    "controller_endpoint": "127.0.0.1:16653",
+    "handshake_settle_seconds": 0.15,
+    "order_counts": {
+      "direct-then-proxy": 10,
+      "proxy-then-direct": 10
+    },
+    "order_seed": 20260804,
+    "payload_size_bytes": 32,
+    "proxy_path": "OpenFlowProxy.proxy pass-through with empty strategy queue and capture queue consumer",
+    "samples_per_arm_per_batch": 120,
+    "timeout_seconds": 3.0,
+    "warmup_per_arm_per_batch_excluded": 20
+  },
+  "controller": {
+    "configured_image": "local/diffcontroller-ryu:4.34",
+    "container_health": "healthy",
+    "container_id": "0b59df14bcbe5984a37103dccf5aef727942d5c647bdf40d096c9049aa42a90c",
+    "container_name": "diffcontroller-controllers-ryu-1",
+    "endpoint": "127.0.0.1:16653",
+    "expected_controller": "Ryu 4.34",
+    "image_id": "sha256:515a29e9f910e0c5c3eee32e659c0cab08fbb74f4df33ca7601bd85b6da3e43d",
+    "repo_digests": [],
+    "repo_digests_note": "Locally built image has no registry RepoDigest; image_id is the recorded content-addressed digest.",
+    "ryu_distribution_version": {
+      "command": "docker exec 0b59df14bcbe5984a37103dccf5aef727942d5c647bdf40d096c9049aa42a90c python -c 'import pkg_resources; print(pkg_resources.get_distribution('\"'\"'ryu'\"'\"').version)'",
+      "output": "4.34",
+      "returncode": 0
+    }
+  },
+  "limitations": [
+    "Single local host and one pinned local Ryu 4.34 image.",
+    "Arms are sequential within batch, with balanced seeded AB/BA order.",
+    "RTT includes Ryu echo processing; the paired delta estimates incremental proxy-path overhead under this load."
+  ],
+  "paired_batch_delta": {
+    "p50": {
+      "batch_delta_stdev_ms": 0.05292655596705264,
+      "ci_95_high_ms": 10.882278,
+      "ci_95_low_ms": 10.836895125,
+      "estimand": "mean paired batch delta (proxy percentile - direct percentile)",
+      "estimate_ms": 10.859186325,
+      "negative_delta_batches": 0,
+      "positive_delta_batches": 20,
+      "zero_delta_batches": 0
+    },
+    "p95": {
+      "batch_delta_stdev_ms": 0.1334041204861704,
+      "ci_95_high_ms": 11.102371832500001,
+      "ci_95_low_ms": 10.987355245,
+      "estimand": "mean paired batch delta (proxy percentile - direct percentile)",
+      "estimate_ms": 11.0418720075,
+      "negative_delta_batches": 0,
+      "positive_delta_batches": 20,
+      "zero_delta_batches": 0
+    },
+    "p99": {
+      "batch_delta_stdev_ms": 6.906206927218367,
+      "ci_95_high_ms": 16.825287541000016,
+      "ci_95_low_ms": 11.120030084,
+      "estimand": "mean paired batch delta (proxy percentile - direct percentile)",
+      "estimate_ms": 13.347585627500004,
+      "negative_delta_batches": 0,
+      "positive_delta_batches": 20,
+      "zero_delta_batches": 0
+    }
+  },
+  "paired_bootstrap_method": "Resample paired whole-batch percentile deltas with replacement; report percentile 95% CI of their mean.",
+  "proxy_capture_frames_consumed": 5801,
+  "proxy_controller_reader_tasks_reaped": 21,
+  "schema_version": 1,
+  "title": "WP5 real Ryu 4.34 direct-vs-DiffController pass-through proxy latency"
+}

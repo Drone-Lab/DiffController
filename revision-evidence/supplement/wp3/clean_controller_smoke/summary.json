@@ -1,0 +1,51 @@
+{
+  "controllers": {
+    "floodlight": {
+      "connected": true,
+      "duration_seconds": 18.865335,
+      "ping_loss_percent": 0.0,
+      "rest_endpoints": [
+        "hosts",
+        "links",
+        "switches"
+      ],
+      "status": "passed"
+    },
+    "onos": {
+      "connected": true,
+      "duration_seconds": 19.963018,
+      "ping_loss_percent": 0.0,
+      "rest_endpoints": [
+        "devices",
+        "hosts",
+        "links"
+      ],
+      "status": "passed"
+    },
+    "opendaylight": {
+      "connected": true,
+      "duration_seconds": 28.016122,
+      "ping_loss_percent": 0.0,
+      "rest_endpoints": [
+        "inventory",
+        "topology"
+      ],
+      "status": "passed"
+    },
+    "ryu": {
+      "connected": true,
+      "duration_seconds": 18.119033,
+      "ping_loss_percent": 0.0,
+      "rest_endpoints": [
+        "hosts",
+        "links",
+        "switches"
+      ],
+      "status": "passed"
+    }
+  },
+  "limitation": "This validates archive extraction and a real four-controller Mininet/REST smoke. It does not rebuild controller images from an empty host.",
+  "schema_version": 1,
+  "scope": "clean-extracted artifact using prebuilt digest-checked controllers",
+  "status": "passed"
+}

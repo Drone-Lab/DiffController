@@ -1,0 +1,35 @@
+[
+  {
+    "entityClass": "DefaultEntityClass",
+    "mac": ["00:00:00:00:00:03"],
+    "ipv4": ["10.0.0.3"],
+    "ipv6": ["fe80::200:ff:fe00:3"],
+    "vlan": ["0x0"],
+    "attachmentPoint": [
+      {
+        "switchDPID": "00:00:00:00:00:00:00:02",
+        "port": 1,
+        "errorStatus": null
+      }
+    ],
+    "lastSeen": 1784125081213
+  },
+  {
+    "entityClass": "DefaultEntityClass",
+    "mac": ["00:00:00:00:00:04"],
+    "ipv4": ["10.0.0.4"],
+    "ipv6": [],
+    "vlan": ["0x0"],
+    "attachmentPoint": [],
+    "lastSeen": 1784125081214
+  },
+  {
+    "entityClass": "DefaultEntityClass",
+    "mac": ["e2:ff:ca:70:38:e7"],
+    "ipv4": [],
+    "ipv6": ["fe80::e0ff:caff:fe70:38e7"],
+    "vlan": ["0x0"],
+    "attachmentPoint": [],
+    "lastSeen": 1784125081215
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "version": "OF_13",
+  "meterConfig": [
+    {
+      "meterId": "1",
+      "flags": "1",
+      "meterBands": [
+        {
+          "type": "DROP",
+          "rate": "1000",
+          "burstSize": "0"
+        }
+      ]
+    }
+  ]
+}

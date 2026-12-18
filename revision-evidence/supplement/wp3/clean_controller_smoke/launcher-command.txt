@@ -1,0 +1,1 @@
+revision/scripts/run_clean_artifact_controller_smoke.sh /home/ziyi/TDSC_DiffController_major_review/revision/runs/clean-artifact-source-build-20260804-r4/artifact_source.zip /home/ziyi/TDSC_DiffController_major_review/revision/runs/clean-artifact-controller-smoke-20260804-r3

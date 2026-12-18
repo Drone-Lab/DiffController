@@ -1,0 +1,1326 @@
+{
+  "aggregate_matched_deltas": {
+    "cpu_mean_delta_load_minus_baseline": {
+      "max": 2.775818181818182,
+      "mean": 0.35238181818181813,
+      "n": 10,
+      "p50": 0.6269090909090907,
+      "p95": 2.7221863636363635
+    },
+    "openflow_p95_delta_load_minus_baseline_ms": {
+      "max": 17.295480050000023,
+      "mean": -0.40444822999999747,
+      "n": 10,
+      "p50": -0.12356310000000004,
+      "p95": 9.571675392500024
+    },
+    "rest_p95_delta_load_minus_baseline_ms": {
+      "max": 1.2252020000000003,
+      "mean": -0.11114193999999937,
+      "n": 10,
+      "p50": -0.08797344999999934,
+      "p95": 0.8930128775000008
+    }
+  },
+  "analysis_unit": "independently repeated matched three-phase cycle",
+  "completed_utc": "2026-08-04T14:56:42Z",
+  "configuration": {
+    "baseline_seconds": 20,
+    "container": "0b59df14bcbe5984a37103dccf5aef727942d5c647bdf40d096c9049aa42a90c",
+    "count_per_repeat": 400,
+    "effective_interval_rate_pps": 20.0,
+    "flood_used": false,
+    "hping3_command": "/usr/sbin/hping3 -S -p 16653 -c 400 -i u50000 127.0.0.1",
+    "hping_interval_microseconds": 50000,
+    "load_seconds": 20,
+    "openflow_endpoint": "127.0.0.1:16653",
+    "rate_pps": 20,
+    "recovery_seconds": 30,
+    "repeats": 10,
+    "rest_url": "http://127.0.0.1:18080/collectswithes/switcheslist/json",
+    "sample_interval_seconds": 1.0,
+    "syn_port": 16653,
+    "target": "127.0.0.1"
+  },
+  "recovery_definition": "first K consecutive recovery samples meeting baseline-derived CPU, OpenFlow Echo RTT, REST RTT, and health thresholds",
+  "recovery_seconds": {
+    "max": 8.016941039997619,
+    "mean": 3.0063829395992796,
+    "n": 10,
+    "p50": 2.005309819498507,
+    "p95": 6.213528804751698
+  },
+  "repeats": [
+    {
+      "cpu_mean_delta_load_minus_baseline": 2.576090909090909,
+      "hping_exit_code": 0,
+      "openflow_p95_delta_load_minus_baseline_ms": -0.73180205,
+      "phases": {
+        "controlled_syn_load": {
+          "container_cpu_percent": {
+            "max": 16.61,
+            "mean": 3.217,
+            "n": 10,
+            "p50": 0.01,
+            "p95": 16.1015
+          },
+          "container_memory_used_mib": {
+            "max": 52.00999927520752,
+            "mean": 51.98499956130981,
+            "n": 10,
+            "p50": 51.97999954223633,
+            "p95": 52.005499601364136
+          },
+          "docker_stats_successes": 10,
+          "openflow_echo_latency_ms": {
+            "max": 0.664497,
+            "mean": 0.5887825999999999,
+            "n": 10,
+            "p50": 0.57694,
+            "p95": 0.66172545
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 10,
+          "rest_latency_ms": {
+            "max": 3.787767,
+            "mean": 2.6355958,
+            "n": 10,
+            "p50": 2.5799605000000003,
+            "p95": 3.3891178500000008
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 10,
+          "samples": 10
+        },
+        "no_load": {
+          "container_cpu_percent": {
+            "max": 6.92,
+            "mean": 0.6409090909090909,
+            "n": 11,
+            "p50": 0.01,
+            "p95": 3.475
+          },
+          "container_memory_used_mib": {
+            "max": 51.97999954223633,
+            "mean": 51.97999954223633,
+            "n": 11,
+            "p50": 51.97999954223633,
+            "p95": 51.97999954223633
+          },
+          "docker_stats_successes": 11,
+          "openflow_echo_latency_ms": {
+            "max": 1.998748,
+            "mean": 0.7756732727272727,
+            "n": 11,
+            "p50": 0.647548,
+            "p95": 1.3935275
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 11,
+          "rest_latency_ms": {
+            "max": 3.888904,
+            "mean": 2.5577782727272727,
+            "n": 11,
+            "p50": 2.359304,
+            "p95": 3.3959335
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 11,
+          "samples": 11
+        },
+        "recovery": {
+          "container_cpu_percent": {
+            "max": 16.31,
+            "mean": 1.1106666666666667,
+            "n": 15,
+            "p50": 0.02,
+            "p95": 4.9840000000000115
+          },
+          "container_memory_used_mib": {
+            "max": 52.429999351501465,
+            "mean": 52.01266619364421,
+            "n": 15,
+            "p50": 51.97999954223633,
+            "p95": 52.14299945831299
+          },
+          "docker_stats_successes": 15,
+          "openflow_echo_latency_ms": {
+            "max": 1.051249,
+            "mean": 0.7104778666666667,
+            "n": 15,
+            "p50": 0.699993,
+            "p95": 0.9284018000000002
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 15,
+          "rest_latency_ms": {
+            "max": 32.635566,
+            "mean": 4.413014333333333,
+            "n": 15,
+            "p50": 2.43459,
+            "p95": 11.90379060000002
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 15,
+          "samples": 15
+        }
+      },
+      "recovery": {
+        "consecutive_samples": 3,
+        "recovered": true,
+        "seconds": 4.0093582950066775,
+        "thresholds": {
+          "cpu_percent": 8.475,
+          "openflow_echo_latency_ms": 7.09029125,
+          "rest_latency_ms": 10.09390025
+        }
+      },
+      "repeat": 1,
+      "rest_p95_delta_load_minus_baseline_ms": -0.006815649999999174
+    },
+    {
+      "cpu_mean_delta_load_minus_baseline": 2.0866363636363636,
+      "hping_exit_code": 0,
+      "openflow_p95_delta_load_minus_baseline_ms": -0.10326360000000001,
+      "phases": {
+        "controlled_syn_load": {
+          "container_cpu_percent": {
+            "max": 15.67,
+            "mean": 2.103,
+            "n": 10,
+            "p50": 0.015,
+            "p95": 10.972000000000008
+          },
+          "container_memory_used_mib": {
+            "max": 52.00999927520752,
+            "mean": 51.98299951553345,
+            "n": 10,
+            "p50": 51.97999954223633,
+            "p95": 51.996499395370485
+          },
+          "docker_stats_successes": 10,
+          "openflow_echo_latency_ms": {
+            "max": 0.842024,
+            "mean": 0.7132125,
+            "n": 10,
+            "p50": 0.7163865,
+            "p95": 0.8101064
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 10,
+          "rest_latency_ms": {
+            "max": 3.455059,
+            "mean": 2.5275505,
+            "n": 10,
+            "p50": 2.2699105,
+            "p95": 3.34164865
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 10,
+          "samples": 10
+        },
+        "no_load": {
+          "container_cpu_percent": {
+            "max": 0.06,
+            "mean": 0.01636363636363636,
+            "n": 11,
+            "p50": 0.01,
+            "p95": 0.045
+          },
+          "container_memory_used_mib": {
+            "max": 51.97999954223633,
+            "mean": 51.97999954223633,
+            "n": 11,
+            "p50": 51.97999954223633,
+            "p95": 51.97999954223633
+          },
+          "docker_stats_successes": 11,
+          "openflow_echo_latency_ms": {
+            "max": 0.970539,
+            "mean": 0.7337542727272727,
+            "n": 11,
+            "p50": 0.757401,
+            "p95": 0.91337
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 11,
+          "rest_latency_ms": {
+            "max": 3.616068,
+            "mean": 2.634968090909091,
+            "n": 11,
+            "p50": 2.519457,
+            "p95": 3.3073059999999996
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 11,
+          "samples": 11
+        },
+        "recovery": {
+          "container_cpu_percent": {
+            "max": 15.95,
+            "mean": 2.215333333333333,
+            "n": 15,
+            "p50": 0.01,
+            "p95": 15.845
+          },
+          "container_memory_used_mib": {
+            "max": 53.40999984741211,
+            "mean": 52.07533289591471,
+            "n": 15,
+            "p50": 51.97999954223633,
+            "p95": 52.408999633789065
+          },
+          "docker_stats_successes": 15,
+          "openflow_echo_latency_ms": {
+            "max": 1.199049,
+            "mean": 0.7550073333333334,
+            "n": 15,
+            "p50": 0.698546,
+            "p95": 1.0734949000000003
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 15,
+          "rest_latency_ms": {
+            "max": 3.932178,
+            "mean": 2.6325969999999996,
+            "n": 15,
+            "p50": 2.512911,
+            "p95": 3.4445496
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 15,
+          "samples": 15
+        }
+      },
+      "recovery": {
+        "consecutive_samples": 3,
+        "recovered": true,
+        "seconds": 2.005596375995083,
+        "thresholds": {
+          "cpu_percent": 5.045,
+          "openflow_echo_latency_ms": 6.370055,
+          "rest_latency_ms": 9.960958999999999
+        }
+      },
+      "repeat": 2,
+      "rest_p95_delta_load_minus_baseline_ms": 0.034342650000000585
+    },
+    {
+      "cpu_mean_delta_load_minus_baseline": -1.3920909090909093,
+      "hping_exit_code": 0,
+      "openflow_p95_delta_load_minus_baseline_ms": -0.21696999999999989,
+      "phases": {
+        "controlled_syn_load": {
+          "container_cpu_percent": {
+            "max": 0.04,
+            "mean": 0.017,
+            "n": 10,
+            "p50": 0.01,
+            "p95": 0.03550000000000001
+          },
+          "container_memory_used_mib": {
+            "max": 52.0,
+            "mean": 51.9819995880127,
+            "n": 10,
+            "p50": 51.97999954223633,
+            "p95": 51.99099979400635
+          },
+          "docker_stats_successes": 10,
+          "openflow_echo_latency_ms": {
+            "max": 0.831728,
+            "mean": 0.6824456,
+            "n": 10,
+            "p50": 0.69497,
+            "p95": 0.8247260000000001
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 10,
+          "rest_latency_ms": {
+            "max": 3.820187,
+            "mean": 2.6971913,
+            "n": 10,
+            "p50": 2.4956665,
+            "p95": 3.73090745
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 10,
+          "samples": 10
+        },
+        "no_load": {
+          "container_cpu_percent": {
+            "max": 15.37,
+            "mean": 1.4090909090909092,
+            "n": 11,
+            "p50": 0.01,
+            "p95": 7.699999999999999
+          },
+          "container_memory_used_mib": {
+            "max": 61.839999198913574,
+            "mean": 52.87636314738881,
+            "n": 11,
+            "p50": 51.97999954223633,
+            "p95": 56.90999937057495
+          },
+          "docker_stats_successes": 11,
+          "openflow_echo_latency_ms": {
+            "max": 1.223416,
+            "mean": 0.7681853636363637,
+            "n": 11,
+            "p50": 0.732963,
+            "p95": 1.041696
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 11,
+          "rest_latency_ms": {
+            "max": 3.279002,
+            "mean": 2.5684954545454546,
+            "n": 11,
+            "p50": 2.483446,
+            "p95": 3.2439035
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 11,
+          "samples": 11
+        },
+        "recovery": {
+          "container_cpu_percent": {
+            "max": 16.13,
+            "mean": 2.484,
+            "n": 15,
+            "p50": 0.02,
+            "p95": 15.780000000000001
+          },
+          "container_memory_used_mib": {
+            "max": 52.00999927520752,
+            "mean": 51.983999506632486,
+            "n": 15,
+            "p50": 51.97999954223633,
+            "p95": 52.00999927520752
+          },
+          "docker_stats_successes": 15,
+          "openflow_echo_latency_ms": {
+            "max": 0.924925,
+            "mean": 0.7184735333333333,
+            "n": 15,
+            "p50": 0.656415,
+            "p95": 0.9164543
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 15,
+          "rest_latency_ms": {
+            "max": 3.838135,
+            "mean": 2.749585,
+            "n": 15,
+            "p50": 2.77114,
+            "p95": 3.5160916
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 15,
+          "samples": 15
+        }
+      },
+      "recovery": {
+        "consecutive_samples": 3,
+        "recovered": true,
+        "seconds": 2.0005151339864824,
+        "thresholds": {
+          "cpu_percent": 12.7,
+          "openflow_echo_latency_ms": 6.562544,
+          "rest_latency_ms": 9.86585525
+        }
+      },
+      "repeat": 3,
+      "rest_p95_delta_load_minus_baseline_ms": 0.4870039500000001
+    },
+    {
+      "cpu_mean_delta_load_minus_baseline": -2.8943636363636362,
+      "hping_exit_code": 0,
+      "openflow_p95_delta_load_minus_baseline_ms": 17.295480050000023,
+      "phases": {
+        "controlled_syn_load": {
+          "container_cpu_percent": {
+            "max": 0.07,
+            "mean": 0.022,
+            "n": 10,
+            "p50": 0.015,
+            "p95": 0.05200000000000003
+          },
+          "container_memory_used_mib": {
+            "max": 51.97999954223633,
+            "mean": 51.97999954223633,
+            "n": 10,
+            "p50": 51.97999954223633,
+            "p95": 51.97999954223633
+          },
+          "docker_stats_successes": 10,
+          "openflow_echo_latency_ms": {
+            "max": 32.349726,
+            "mean": 3.861162899999999,
+            "n": 10,
+            "p50": 0.7451305,
+            "p95": 18.152972550000023
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 10,
+          "rest_latency_ms": {
+            "max": 4.588107,
+            "mean": 2.8082865999999997,
+            "n": 10,
+            "p50": 2.5180105,
+            "p95": 4.1389260000000005
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 10,
+          "samples": 10
+        },
+        "no_load": {
+          "container_cpu_percent": {
+            "max": 16.16,
+            "mean": 2.916363636363636,
+            "n": 11,
+            "p50": 0.02,
+            "p95": 15.969999999999999
+          },
+          "container_memory_used_mib": {
+            "max": 52.02999973297119,
+            "mean": 51.98636323755438,
+            "n": 11,
+            "p50": 51.97999954223633,
+            "p95": 52.014999866485596
+          },
+          "docker_stats_successes": 11,
+          "openflow_echo_latency_ms": {
+            "max": 0.906154,
+            "mean": 0.7190649090909091,
+            "n": 11,
+            "p50": 0.711609,
+            "p95": 0.8574925
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 11,
+          "rest_latency_ms": {
+            "max": 3.151762,
+            "mean": 2.500417,
+            "n": 11,
+            "p50": 2.44273,
+            "p95": 2.913724
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 11,
+          "samples": 11
+        },
+        "recovery": {
+          "container_cpu_percent": {
+            "max": 15.32,
+            "mean": 1.278,
+            "n": 15,
+            "p50": 0.02,
+            "p95": 7.130000000000008
+          },
+          "container_memory_used_mib": {
+            "max": 51.989999771118164,
+            "mean": 51.98066622416179,
+            "n": 15,
+            "p50": 51.97999954223633,
+            "p95": 51.982999610900876
+          },
+          "docker_stats_successes": 15,
+          "openflow_echo_latency_ms": {
+            "max": 1.141257,
+            "mean": 0.7010144666666667,
+            "n": 15,
+            "p50": 0.660764,
+            "p95": 0.9652518000000001
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 15,
+          "rest_latency_ms": {
+            "max": 2.852849,
+            "mean": 2.432330733333333,
+            "n": 15,
+            "p50": 2.395435,
+            "p95": 2.7977912000000003
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 15,
+          "samples": 15
+        }
+      },
+      "recovery": {
+        "consecutive_samples": 3,
+        "recovered": true,
+        "seconds": 2.005023263001931,
+        "thresholds": {
+          "cpu_percent": 20.97,
+          "openflow_echo_latency_ms": 6.28623875,
+          "rest_latency_ms": 9.370586
+        }
+      },
+      "repeat": 4,
+      "rest_p95_delta_load_minus_baseline_ms": 1.2252020000000003
+    },
+    {
+      "cpu_mean_delta_load_minus_baseline": 1.267181818181818,
+      "hping_exit_code": 0,
+      "openflow_p95_delta_load_minus_baseline_ms": -0.05869455000000001,
+      "phases": {
+        "controlled_syn_load": {
+          "container_cpu_percent": {
+            "max": 15.94,
+            "mean": 3.1689999999999996,
+            "n": 10,
+            "p50": 0.02,
+            "p95": 15.787
+          },
+          "container_memory_used_mib": {
+            "max": 51.989999771118164,
+            "mean": 51.98099956512451,
+            "n": 10,
+            "p50": 51.97999954223633,
+            "p95": 51.985499668121335
+          },
+          "docker_stats_successes": 10,
+          "openflow_echo_latency_ms": {
+            "max": 0.736962,
+            "mean": 0.6304025,
+            "n": 10,
+            "p50": 0.6395845,
+            "p95": 0.71654595
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 10,
+          "rest_latency_ms": {
+            "max": 3.770248,
+            "mean": 2.5000004000000002,
+            "n": 10,
+            "p50": 2.4009945000000004,
+            "p95": 3.214327000000001
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 10,
+          "samples": 10
+        },
+        "no_load": {
+          "container_cpu_percent": {
+            "max": 15.59,
+            "mean": 1.9018181818181816,
+            "n": 11,
+            "p50": 0.02,
+            "p95": 10.385
+          },
+          "container_memory_used_mib": {
+            "max": 52.019999504089355,
+            "mean": 51.98727226257324,
+            "n": 11,
+            "p50": 51.97999954223633,
+            "p95": 52.019999504089355
+          },
+          "docker_stats_successes": 11,
+          "openflow_echo_latency_ms": {
+            "max": 0.821827,
+            "mean": 0.6524293636363636,
+            "n": 11,
+            "p50": 0.652479,
+            "p95": 0.7752405
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 11,
+          "rest_latency_ms": {
+            "max": 3.635471,
+            "mean": 2.5348799090909093,
+            "n": 11,
+            "p50": 2.50033,
+            "p95": 3.1682509999999997
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 11,
+          "samples": 11
+        },
+        "recovery": {
+          "container_cpu_percent": {
+            "max": 3.98,
+            "mean": 0.2806666666666667,
+            "n": 15,
+            "p50": 0.01,
+            "p95": 1.2220000000000029
+          },
+          "container_memory_used_mib": {
+            "max": 56.839999198913574,
+            "mean": 52.303999519348146,
+            "n": 15,
+            "p50": 51.97999954223633,
+            "p95": 53.437999439239505
+          },
+          "docker_stats_successes": 15,
+          "openflow_echo_latency_ms": {
+            "max": 1.712687,
+            "mean": 0.7215203333333334,
+            "n": 15,
+            "p50": 0.618445,
+            "p95": 1.1094102000000006
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 15,
+          "rest_latency_ms": {
+            "max": 7.152654,
+            "mean": 2.7281098666666663,
+            "n": 15,
+            "p50": 2.302592,
+            "p95": 4.341370700000002
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 15,
+          "samples": 15
+        }
+      },
+      "recovery": {
+        "consecutive_samples": 3,
+        "recovered": true,
+        "seconds": 2.004992409987608,
+        "thresholds": {
+          "cpu_percent": 15.385,
+          "openflow_echo_latency_ms": 6.16286075,
+          "rest_latency_ms": 9.7523765
+        }
+      },
+      "repeat": 5,
+      "rest_p95_delta_load_minus_baseline_ms": 0.046076000000001116
+    },
+    {
+      "cpu_mean_delta_load_minus_baseline": 2.775818181818182,
+      "hping_exit_code": 0,
+      "openflow_p95_delta_load_minus_baseline_ms": -0.18294434999999976,
+      "phases": {
+        "controlled_syn_load": {
+          "container_cpu_percent": {
+            "max": 16.56,
+            "mean": 3.224,
+            "n": 10,
+            "p50": 0.01,
+            "p95": 16.1055
+          },
+          "container_memory_used_mib": {
+            "max": 51.97999954223633,
+            "mean": 51.97999954223633,
+            "n": 10,
+            "p50": 51.97999954223633,
+            "p95": 51.97999954223633
+          },
+          "docker_stats_successes": 10,
+          "openflow_echo_latency_ms": {
+            "max": 0.9282,
+            "mean": 0.6593192,
+            "n": 10,
+            "p50": 0.6400205,
+            "p95": 0.8359306500000002
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 10,
+          "rest_latency_ms": {
+            "max": 4.308148,
+            "mean": 2.5434388,
+            "n": 10,
+            "p50": 2.3645295,
+            "p95": 3.4685366500000017
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 10,
+          "samples": 10
+        },
+        "no_load": {
+          "container_cpu_percent": {
+            "max": 4.75,
+            "mean": 0.4481818181818182,
+            "n": 11,
+            "p50": 0.01,
+            "p95": 2.395
+          },
+          "container_memory_used_mib": {
+            "max": 51.97999954223633,
+            "mean": 51.97999954223633,
+            "n": 11,
+            "p50": 51.97999954223633,
+            "p95": 51.97999954223633
+          },
+          "docker_stats_successes": 11,
+          "openflow_echo_latency_ms": {
+            "max": 1.159241,
+            "mean": 0.7762111818181818,
+            "n": 11,
+            "p50": 0.714402,
+            "p95": 1.018875
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 11,
+          "rest_latency_ms": {
+            "max": 5.070549,
+            "mean": 3.0401854545454543,
+            "n": 11,
+            "p50": 2.564056,
+            "p95": 4.4011005
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 11,
+          "samples": 11
+        },
+        "recovery": {
+          "container_cpu_percent": {
+            "max": 15.52,
+            "mean": 1.4726666666666666,
+            "n": 15,
+            "p50": 0.01,
+            "p95": 9.115000000000006
+          },
+          "container_memory_used_mib": {
+            "max": 61.59999942779541,
+            "mean": 52.6239995320638,
+            "n": 15,
+            "p50": 51.97999954223633,
+            "p95": 54.89399948120118
+          },
+          "docker_stats_successes": 15,
+          "openflow_echo_latency_ms": {
+            "max": 1.275147,
+            "mean": 0.7120099333333333,
+            "n": 15,
+            "p50": 0.660778,
+            "p95": 1.0009906000000002
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 15,
+          "rest_latency_ms": {
+            "max": 3.173588,
+            "mean": 2.8281338000000003,
+            "n": 15,
+            "p50": 2.894227,
+            "p95": 3.1321669
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 15,
+          "samples": 15
+        }
+      },
+      "recovery": {
+        "consecutive_samples": 3,
+        "recovered": true,
+        "seconds": 2.0132831540104235,
+        "thresholds": {
+          "cpu_percent": 7.395,
+          "openflow_echo_latency_ms": 6.5283125,
+          "rest_latency_ms": 11.601650750000001
+        }
+      },
+      "repeat": 6,
+      "rest_p95_delta_load_minus_baseline_ms": -0.9325638499999984
+    },
+    {
+      "cpu_mean_delta_load_minus_baseline": -0.013363636363636383,
+      "hping_exit_code": 0,
+      "openflow_p95_delta_load_minus_baseline_ms": -0.14386260000000006,
+      "phases": {
+        "controlled_syn_load": {
+          "container_cpu_percent": {
+            "max": 1.65,
+            "mean": 0.183,
+            "n": 10,
+            "p50": 0.02,
+            "p95": 0.9255000000000011
+          },
+          "container_memory_used_mib": {
+            "max": 51.97999954223633,
+            "mean": 51.97999954223633,
+            "n": 10,
+            "p50": 51.97999954223633,
+            "p95": 51.97999954223633
+          },
+          "docker_stats_successes": 10,
+          "openflow_echo_latency_ms": {
+            "max": 1.205126,
+            "mean": 0.7138164,
+            "n": 10,
+            "p50": 0.6295465,
+            "p95": 1.0928114
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 10,
+          "rest_latency_ms": {
+            "max": 3.30805,
+            "mean": 2.6127320999999997,
+            "n": 10,
+            "p50": 2.4064740000000002,
+            "p95": 3.29134285
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 10,
+          "samples": 10
+        },
+        "no_load": {
+          "container_cpu_percent": {
+            "max": 2.0,
+            "mean": 0.19636363636363638,
+            "n": 11,
+            "p50": 0.02,
+            "p95": 1.015
+          },
+          "container_memory_used_mib": {
+            "max": 55.40999984741211,
+            "mean": 52.291817751797765,
+            "n": 11,
+            "p50": 51.97999954223633,
+            "p95": 53.69499969482422
+          },
+          "docker_stats_successes": 11,
+          "openflow_echo_latency_ms": {
+            "max": 1.684852,
+            "mean": 0.7569212727272727,
+            "n": 11,
+            "p50": 0.620478,
+            "p95": 1.236674
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 11,
+          "rest_latency_ms": {
+            "max": 3.819947,
+            "mean": 2.645214636363636,
+            "n": 11,
+            "p50": 2.472275,
+            "p95": 3.702285
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 11,
+          "samples": 11
+        },
+        "recovery": {
+          "container_cpu_percent": {
+            "max": 16.35,
+            "mean": 3.177333333333334,
+            "n": 15,
+            "p50": 0.02,
+            "p95": 15.909
+          },
+          "container_memory_used_mib": {
+            "max": 52.019999504089355,
+            "mean": 51.982666206359866,
+            "n": 15,
+            "p50": 51.97999954223633,
+            "p95": 51.99199953079224
+          },
+          "docker_stats_successes": 15,
+          "openflow_echo_latency_ms": {
+            "max": 1.326149,
+            "mean": 0.7735271333333333,
+            "n": 15,
+            "p50": 0.708374,
+            "p95": 1.1181104000000002
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 15,
+          "rest_latency_ms": {
+            "max": 4.324671,
+            "mean": 2.652725666666667,
+            "n": 15,
+            "p50": 2.352721,
+            "p95": 4.145625
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 15,
+          "samples": 15
+        }
+      },
+      "recovery": {
+        "consecutive_samples": 3,
+        "recovered": true,
+        "seconds": 8.016941039997619,
+        "thresholds": {
+          "cpu_percent": 6.015,
+          "openflow_echo_latency_ms": 6.855011,
+          "rest_latency_ms": 10.5534275
+        }
+      },
+      "repeat": 7,
+      "rest_p95_delta_load_minus_baseline_ms": -0.4109421499999999
+    },
+    {
+      "cpu_mean_delta_load_minus_baseline": -3.3247272727272725,
+      "hping_exit_code": 0,
+      "openflow_p95_delta_load_minus_baseline_ms": 0.13146970000000002,
+      "phases": {
+        "controlled_syn_load": {
+          "container_cpu_percent": {
+            "max": 0.04,
+            "mean": 0.018,
+            "n": 10,
+            "p50": 0.01,
+            "p95": 0.04
+          },
+          "container_memory_used_mib": {
+            "max": 51.989999771118164,
+            "mean": 51.989999771118164,
+            "n": 10,
+            "p50": 51.989999771118164,
+            "p95": 51.989999771118164
+          },
+          "docker_stats_successes": 10,
+          "openflow_echo_latency_ms": {
+            "max": 1.024954,
+            "mean": 0.7728754,
+            "n": 10,
+            "p50": 0.755155,
+            "p95": 1.0085362
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 10,
+          "rest_latency_ms": {
+            "max": 3.123359,
+            "mean": 2.4583524,
+            "n": 10,
+            "p50": 2.4744815,
+            "p95": 2.874263750000001
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 10,
+          "samples": 10
+        },
+        "no_load": {
+          "container_cpu_percent": {
+            "max": 15.95,
+            "mean": 3.3427272727272723,
+            "n": 11,
+            "p50": 0.02,
+            "p95": 15.655
+          },
+          "container_memory_used_mib": {
+            "max": 57.56999969482422,
+            "mean": 52.49272693287242,
+            "n": 11,
+            "p50": 51.989999771118164,
+            "p95": 54.77999973297119
+          },
+          "docker_stats_successes": 11,
+          "openflow_echo_latency_ms": {
+            "max": 0.977557,
+            "mean": 0.691208,
+            "n": 11,
+            "p50": 0.653236,
+            "p95": 0.8770665
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 11,
+          "rest_latency_ms": {
+            "max": 3.372791,
+            "mean": 2.6313833636363637,
+            "n": 11,
+            "p50": 2.46957,
+            "p95": 3.3211019999999998
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 11,
+          "samples": 11
+        },
+        "recovery": {
+          "container_cpu_percent": {
+            "max": 15.86,
+            "mean": 1.1153333333333333,
+            "n": 15,
+            "p50": 0.02,
+            "p95": 5.20600000000001
+          },
+          "container_memory_used_mib": {
+            "max": 52.0,
+            "mean": 51.99066645304362,
+            "n": 15,
+            "p50": 51.989999771118164,
+            "p95": 51.99299983978271
+          },
+          "docker_stats_successes": 15,
+          "openflow_echo_latency_ms": {
+            "max": 1.009476,
+            "mean": 0.7287696,
+            "n": 15,
+            "p50": 0.756006,
+            "p95": 0.8795364000000002
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 15,
+          "rest_latency_ms": {
+            "max": 19.641041,
+            "mean": 3.5989729333333336,
+            "n": 15,
+            "p50": 2.32706,
+            "p95": 8.355312700000011
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 15,
+          "samples": 15
+        }
+      },
+      "recovery": {
+        "consecutive_samples": 3,
+        "recovered": true,
+        "seconds": 1.995587773999432,
+        "thresholds": {
+          "cpu_percent": 20.655,
+          "openflow_echo_latency_ms": 6.3155997500000005,
+          "rest_latency_ms": 9.981653
+        }
+      },
+      "repeat": 8,
+      "rest_p95_delta_load_minus_baseline_ms": -0.446838249999999
+    },
+    {
+      "cpu_mean_delta_load_minus_baseline": -0.2140000000000004,
+      "hping_exit_code": 0,
+      "openflow_p95_delta_load_minus_baseline_ms": 0.006753800000000032,
+      "phases": {
+        "controlled_syn_load": {
+          "container_cpu_percent": {
+            "max": 16.27,
+            "mean": 2.6559999999999997,
+            "n": 10,
+            "p50": 0.02,
+            "p95": 13.507000000000005
+          },
+          "container_memory_used_mib": {
+            "max": 60.91999912261963,
+            "mean": 52.88299970626831,
+            "n": 10,
+            "p50": 51.989999771118164,
+            "p95": 56.901499414443975
+          },
+          "docker_stats_successes": 10,
+          "openflow_echo_latency_ms": {
+            "max": 0.811509,
+            "mean": 0.6898941,
+            "n": 10,
+            "p50": 0.690744,
+            "p95": 0.7912023000000001
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 10,
+          "rest_latency_ms": {
+            "max": 2.700865,
+            "mean": 2.4340409000000003,
+            "n": 10,
+            "p50": 2.3625995,
+            "p95": 2.69780365
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 10,
+          "samples": 10
+        },
+        "no_load": {
+          "container_cpu_percent": {
+            "max": 15.98,
+            "mean": 2.87,
+            "n": 11,
+            "p50": 0.02,
+            "p95": 15.72
+          },
+          "container_memory_used_mib": {
+            "max": 51.989999771118164,
+            "mean": 51.989999771118164,
+            "n": 11,
+            "p50": 51.989999771118164,
+            "p95": 51.989999771118164
+          },
+          "docker_stats_successes": 11,
+          "openflow_echo_latency_ms": {
+            "max": 0.795614,
+            "mean": 0.6939519090909091,
+            "n": 11,
+            "p50": 0.698346,
+            "p95": 0.7844485000000001
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 11,
+          "rest_latency_ms": {
+            "max": 3.733408,
+            "mean": 2.7619253636363634,
+            "n": 11,
+            "p50": 2.605496,
+            "p95": 3.6355565
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 11,
+          "samples": 11
+        },
+        "recovery": {
+          "container_cpu_percent": {
+            "max": 0.03,
+            "mean": 0.014,
+            "n": 15,
+            "p50": 0.01,
+            "p95": 0.03
+          },
+          "container_memory_used_mib": {
+            "max": 51.989999771118164,
+            "mean": 51.989999771118164,
+            "n": 15,
+            "p50": 51.989999771118164,
+            "p95": 51.989999771118164
+          },
+          "docker_stats_successes": 15,
+          "openflow_echo_latency_ms": {
+            "max": 0.93539,
+            "mean": 0.6905886666666666,
+            "n": 15,
+            "p50": 0.664532,
+            "p95": 0.8547577000000001
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 15,
+          "rest_latency_ms": {
+            "max": 3.332788,
+            "mean": 2.550550733333333,
+            "n": 15,
+            "p50": 2.425522,
+            "p95": 3.3086184
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 15,
+          "samples": 15
+        }
+      },
+      "recovery": {
+        "consecutive_samples": 3,
+        "recovered": true,
+        "seconds": 2.0043317210074747,
+        "thresholds": {
+          "cpu_percent": 20.72,
+          "openflow_echo_latency_ms": 6.17667275,
+          "rest_latency_ms": 10.45333475
+        }
+      },
+      "repeat": 9,
+      "rest_p95_delta_load_minus_baseline_ms": -0.9377528499999999
+    },
+    {
+      "cpu_mean_delta_load_minus_baseline": 2.6566363636363635,
+      "hping_exit_code": 0,
+      "openflow_p95_delta_load_minus_baseline_ms": -20.0406487,
+      "phases": {
+        "controlled_syn_load": {
+          "container_cpu_percent": {
+            "max": 15.93,
+            "mean": 2.673,
+            "n": 10,
+            "p50": 0.025,
+            "p95": 13.540500000000002
+          },
+          "container_memory_used_mib": {
+            "max": 52.019999504089355,
+            "mean": 51.992999744415286,
+            "n": 10,
+            "p50": 51.989999771118164,
+            "p95": 52.00649962425232
+          },
+          "docker_stats_successes": 10,
+          "openflow_echo_latency_ms": {
+            "max": 0.816727,
+            "mean": 0.6336466,
+            "n": 10,
+            "p50": 0.622342,
+            "p95": 0.7658653000000001
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 10,
+          "rest_latency_ms": {
+            "max": 3.085783,
+            "mean": 2.4142149,
+            "n": 10,
+            "p50": 2.3012275,
+            "p95": 2.93639425
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 10,
+          "samples": 10
+        },
+        "no_load": {
+          "container_cpu_percent": {
+            "max": 0.06,
+            "mean": 0.01636363636363636,
+            "n": 11,
+            "p50": 0.01,
+            "p95": 0.04
+          },
+          "container_memory_used_mib": {
+            "max": 51.989999771118164,
+            "mean": 51.989999771118164,
+            "n": 11,
+            "p50": 51.989999771118164,
+            "p95": 51.989999771118164
+          },
+          "docker_stats_successes": 11,
+          "openflow_echo_latency_ms": {
+            "max": 40.710902,
+            "mean": 4.286611909090909,
+            "n": 11,
+            "p50": 0.652191,
+            "p95": 20.806514
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 11,
+          "rest_latency_ms": {
+            "max": 3.559806,
+            "mean": 2.462676545454545,
+            "n": 11,
+            "p50": 2.348721,
+            "p95": 3.1055254999999997
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 11,
+          "samples": 11
+        },
+        "recovery": {
+          "container_cpu_percent": {
+            "max": 16.14,
+            "mean": 2.1293333333333333,
+            "n": 15,
+            "p50": 0.02,
+            "p95": 15.699000000000002
+          },
+          "container_memory_used_mib": {
+            "max": 61.9399995803833,
+            "mean": 52.65333309173584,
+            "n": 15,
+            "p50": 51.989999771118164,
+            "p95": 54.97499971389771
+          },
+          "docker_stats_successes": 15,
+          "openflow_echo_latency_ms": {
+            "max": 0.764888,
+            "mean": 0.6243649333333333,
+            "n": 15,
+            "p50": 0.611162,
+            "p95": 0.7642369999999999
+          },
+          "openflow_echo_success_rate": 1.0,
+          "openflow_echo_successes": 15,
+          "rest_latency_ms": {
+            "max": 4.073997,
+            "mean": 2.482424066666667,
+            "n": 15,
+            "p50": 2.316685,
+            "p95": 3.170651900000001
+          },
+          "rest_success_rate": 1.0,
+          "rest_successes": 15,
+          "samples": 15
+        }
+      },
+      "recovery": {
+        "consecutive_samples": 3,
+        "recovered": true,
+        "seconds": 4.008200229000067,
+        "thresholds": {
+          "cpu_percent": 5.04,
+          "openflow_echo_latency_ms": 36.209771,
+          "rest_latency_ms": 9.65828825
+        }
+      },
+      "repeat": 10,
+      "rest_p95_delta_load_minus_baseline_ms": -0.1691312499999995
+    }
+  ],
+  "schema_version": 1
+}

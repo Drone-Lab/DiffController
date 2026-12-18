@@ -1,0 +1,855 @@
+{
+  "rows": [
+    {
+      "_ring_only_details": [
+        {
+          "ring_case_numbers": [
+            7
+          ],
+          "seed": 9401,
+          "standard_case_numbers": [
+            7
+          ],
+          "strategy": "[0,of_features_reply,*,DUP,n=2]",
+          "strategy_id": "7fe72211ca2977df"
+        }
+      ],
+      "candidate_cluster_reproduction_rate": 0.2777777777777778,
+      "delta_differential_cases_ring_minus_standard": -12.0,
+      "delta_duration_seconds_ring_minus_standard": 187.02833181500318,
+      "delta_execution_success_cases_ring_minus_standard": -7.0,
+      "delta_rest_collection_availability_ratio_ring_minus_standard": -0.04166666666666674,
+      "delta_state_delta_cases_ring_minus_standard": -11.0,
+      "delta_time_to_first_differential_seconds_ring_minus_standard": 112.0,
+      "delta_unique_state_delta_signatures_ring_minus_standard": -10.0,
+      "minimum_ring_cases": 60,
+      "newly_observed_ring_only_candidate_semantic_cluster_ids": "SC-0249e78d1cbbc969",
+      "newly_observed_ring_only_candidate_semantic_clusters": 1,
+      "reproduced_candidate_semantic_clusters": 5,
+      "reproduced_positive_strategy_count": 5,
+      "ring_candidate_semantic_clusters": 6,
+      "ring_cases_total": 60.0,
+      "ring_completeness_note": "",
+      "ring_differential_cases": 6.0,
+      "ring_duration_seconds": 1785.8906556690054,
+      "ring_execution_success_cases": 0.0,
+      "ring_labels_considered": "r2,r1",
+      "ring_only_positive_strategy_count": 1,
+      "ring_positive_strategy_count": 6,
+      "ring_rest_available_collections": 17,
+      "ring_rest_collection_availability_ratio": 0.9444444444444444,
+      "ring_rest_total_collections": 18,
+      "ring_run": "wp5-topology-ring-full-seed-9401-r1",
+      "ring_state_delta_cases": 9.0,
+      "ring_status": "completed",
+      "ring_time_to_first_differential_seconds": 183.0,
+      "ring_unique_state_delta_signatures": 9.0,
+      "seed": 9401,
+      "shared_strategy_count": 60,
+      "standard_candidate_semantic_clusters": 18,
+      "standard_cases_total": 60.0,
+      "standard_differential_cases": 18.0,
+      "standard_duration_seconds": 1598.8623238540022,
+      "standard_execution_success_cases": 7.0,
+      "standard_only_candidate_semantic_cluster_ids": "SC-1fefee0ee31b4cdd|SC-42df173e878f61b5|SC-43183396288ff19c|SC-6a62a936690fcb1f|SC-8e4886a83d0af3fd|SC-9c6a54c2b68f593e|SC-b42d0de86371e3e1|SC-d735c07aa7d1dd3d|SC-d893125243649e8c|SC-e05399805a473216|SC-e0ec799eb235cf62|SC-e362954ae7998ac7|SC-e4bddfb45cd44aa4",
+      "standard_only_candidate_semantic_clusters": 13,
+      "standard_only_positive_strategy_count": 13,
+      "standard_positive_reproduction_rate_in_ring": 0.2777777777777778,
+      "standard_positive_strategy_count": 18,
+      "standard_rest_available_collections": 71,
+      "standard_rest_collection_availability_ratio": 0.9861111111111112,
+      "standard_rest_total_collections": 72,
+      "standard_run": "wp3-formal-full-seed-9401-r2",
+      "standard_state_delta_cases": 20.0,
+      "standard_status": "completed",
+      "standard_time_to_first_differential_seconds": 71.0,
+      "standard_unique_state_delta_signatures": 19.0
+    },
+    {
+      "_ring_only_details": [
+        {
+          "ring_case_numbers": [
+            33
+          ],
+          "seed": 9402,
+          "standard_case_numbers": [
+            33
+          ],
+          "strategy": "[0,of_packet_in,*,MOD,field=(match.match.oxm_list.mpls_label)&val=(0x3e1e2873)]",
+          "strategy_id": "2a66975a121d6eef"
+        }
+      ],
+      "candidate_cluster_reproduction_rate": 0.2777777777777778,
+      "delta_differential_cases_ring_minus_standard": -12.0,
+      "delta_duration_seconds_ring_minus_standard": 166.57903449999867,
+      "delta_execution_success_cases_ring_minus_standard": -5.0,
+      "delta_rest_collection_availability_ratio_ring_minus_standard": -0.0625,
+      "delta_state_delta_cases_ring_minus_standard": -9.0,
+      "delta_time_to_first_differential_seconds_ring_minus_standard": 112.0,
+      "delta_unique_state_delta_signatures_ring_minus_standard": -7.0,
+      "minimum_ring_cases": 60,
+      "newly_observed_ring_only_candidate_semantic_cluster_ids": "SC-ab6c94d0902b2466",
+      "newly_observed_ring_only_candidate_semantic_clusters": 1,
+      "reproduced_candidate_semantic_clusters": 5,
+      "reproduced_positive_strategy_count": 5,
+      "ring_candidate_semantic_clusters": 6,
+      "ring_cases_total": 60.0,
+      "ring_completeness_note": "",
+      "ring_differential_cases": 6.0,
+      "ring_duration_seconds": 1753.9404803229845,
+      "ring_execution_success_cases": 0.0,
+      "ring_labels_considered": "r2,r1",
+      "ring_only_positive_strategy_count": 1,
+      "ring_positive_strategy_count": 6,
+      "ring_rest_available_collections": 15,
+      "ring_rest_collection_availability_ratio": 0.9375,
+      "ring_rest_total_collections": 16,
+      "ring_run": "wp5-topology-ring-full-seed-9402-r1",
+      "ring_state_delta_cases": 9.0,
+      "ring_status": "completed",
+      "ring_time_to_first_differential_seconds": 183.0,
+      "ring_unique_state_delta_signatures": 9.0,
+      "seed": 9402,
+      "shared_strategy_count": 60,
+      "standard_candidate_semantic_clusters": 18,
+      "standard_cases_total": 60.0,
+      "standard_differential_cases": 18.0,
+      "standard_duration_seconds": 1587.3614458229858,
+      "standard_execution_success_cases": 5.0,
+      "standard_only_candidate_semantic_cluster_ids": "SC-0699dab48e70abb0|SC-1709991bdad3090d|SC-1c7a1e8b05b93f85|SC-1eeda59bc38e7adb|SC-3496660ef23529cb|SC-42483e895bdf3085|SC-5f3c9c0e0cc85ce5|SC-60ac5ba71f1f5f2c|SC-60b4b1cf829332ab|SC-65221b20e6e25e46|SC-beeca9f5d886b241|SC-d7094f0c4d99f956|SC-ed64f3b9cf136a81",
+      "standard_only_candidate_semantic_clusters": 13,
+      "standard_only_positive_strategy_count": 13,
+      "standard_positive_reproduction_rate_in_ring": 0.2777777777777778,
+      "standard_positive_strategy_count": 18,
+      "standard_rest_available_collections": 68,
+      "standard_rest_collection_availability_ratio": 1.0,
+      "standard_rest_total_collections": 68,
+      "standard_run": "wp3-formal-full-seed-9402-r1",
+      "standard_state_delta_cases": 18.0,
+      "standard_status": "completed",
+      "standard_time_to_first_differential_seconds": 71.0,
+      "standard_unique_state_delta_signatures": 16.0
+    },
+    {
+      "_ring_only_details": [
+        {
+          "ring_case_numbers": [
+            7
+          ],
+          "seed": 9403,
+          "standard_case_numbers": [
+            7
+          ],
+          "strategy": "[0,of_features_reply,*,BUILD,type=(of_async_get_request)&val=({'xid': '0x615db980'})]",
+          "strategy_id": "5908effde5953332"
+        }
+      ],
+      "candidate_cluster_reproduction_rate": 0.2631578947368421,
+      "delta_differential_cases_ring_minus_standard": -13.0,
+      "delta_duration_seconds_ring_minus_standard": 158.99331678802264,
+      "delta_execution_success_cases_ring_minus_standard": -6.0,
+      "delta_rest_collection_availability_ratio_ring_minus_standard": -0.0625,
+      "delta_state_delta_cases_ring_minus_standard": -13.0,
+      "delta_time_to_first_differential_seconds_ring_minus_standard": 112.0,
+      "delta_unique_state_delta_signatures_ring_minus_standard": -9.0,
+      "minimum_ring_cases": 60,
+      "newly_observed_ring_only_candidate_semantic_cluster_ids": "SC-ed71639e9b1b2df6",
+      "newly_observed_ring_only_candidate_semantic_clusters": 1,
+      "reproduced_candidate_semantic_clusters": 5,
+      "reproduced_positive_strategy_count": 5,
+      "ring_candidate_semantic_clusters": 6,
+      "ring_cases_total": 60.0,
+      "ring_completeness_note": "",
+      "ring_differential_cases": 6.0,
+      "ring_duration_seconds": 1747.6298317150213,
+      "ring_execution_success_cases": 0.0,
+      "ring_labels_considered": "r2,r1",
+      "ring_only_positive_strategy_count": 1,
+      "ring_positive_strategy_count": 6,
+      "ring_rest_available_collections": 15,
+      "ring_rest_collection_availability_ratio": 0.9375,
+      "ring_rest_total_collections": 16,
+      "ring_run": "wp5-topology-ring-full-seed-9403-r2",
+      "ring_state_delta_cases": 8.0,
+      "ring_status": "completed",
+      "ring_time_to_first_differential_seconds": 183.0,
+      "ring_unique_state_delta_signatures": 7.0,
+      "seed": 9403,
+      "shared_strategy_count": 60,
+      "standard_candidate_semantic_clusters": 19,
+      "standard_cases_total": 60.0,
+      "standard_differential_cases": 19.0,
+      "standard_duration_seconds": 1588.6365149269986,
+      "standard_execution_success_cases": 6.0,
+      "standard_only_candidate_semantic_cluster_ids": "SC-0ecef98740ed73f2|SC-1a5a0bc6ac59fe0e|SC-26296dcdfad9ea26|SC-395662ac5a4d7581|SC-4d366d94013f9b0b|SC-503ce6faa3a358a6|SC-c29fa486a032b5cb|SC-c8a1dc953ed2fb4e|SC-db582e039b2ea2a4|SC-e7a67cbe90cbf403|SC-f1a250e6bf6c1d99|SC-f7535b21916e98fc|SC-fe4d6421ed64c748|SC-ffcf60d12e5d82cf",
+      "standard_only_candidate_semantic_clusters": 14,
+      "standard_only_positive_strategy_count": 14,
+      "standard_positive_reproduction_rate_in_ring": 0.2631578947368421,
+      "standard_positive_strategy_count": 19,
+      "standard_rest_available_collections": 69,
+      "standard_rest_collection_availability_ratio": 1.0,
+      "standard_rest_total_collections": 69,
+      "standard_run": "wp3-formal-full-seed-9403-r1",
+      "standard_state_delta_cases": 21.0,
+      "standard_status": "completed",
+      "standard_time_to_first_differential_seconds": 71.0,
+      "standard_unique_state_delta_signatures": 16.0
+    },
+    {
+      "_ring_only_details": [
+        {
+          "ring_case_numbers": [
+            40
+          ],
+          "seed": 9404,
+          "standard_case_numbers": [
+            40
+          ],
+          "strategy": "[0,of_features_reply,*,BUILD,type=(of_aggregate_stats_reply)&val=({'xid': '0xddbd767a', 'flags': '0x9733', 'packet_count': '0x988fd18375d77ed9', 'byte_count': '0x2b7570b8ffe3d009', 'flow_count': '0x73f27e80'})]",
+          "strategy_id": "31bced7d0a4af5a8"
+        },
+        {
+          "ring_case_numbers": [
+            7
+          ],
+          "seed": 9404,
+          "standard_case_numbers": [
+            7
+          ],
+          "strategy": "[0,of_features_reply,*,DUP,n=2]",
+          "strategy_id": "7fe72211ca2977df"
+        }
+      ],
+      "candidate_cluster_reproduction_rate": 0.21739130434782608,
+      "delta_differential_cases_ring_minus_standard": -16.0,
+      "delta_duration_seconds_ring_minus_standard": 205.0538063829881,
+      "delta_execution_success_cases_ring_minus_standard": -8.0,
+      "delta_rest_collection_availability_ratio_ring_minus_standard": -0.050000000000000044,
+      "delta_state_delta_cases_ring_minus_standard": -14.0,
+      "delta_time_to_first_differential_seconds_ring_minus_standard": 111.0,
+      "delta_unique_state_delta_signatures_ring_minus_standard": -11.0,
+      "minimum_ring_cases": 60,
+      "newly_observed_ring_only_candidate_semantic_cluster_ids": "SC-0249e78d1cbbc969|SC-a252fd09237cbba8",
+      "newly_observed_ring_only_candidate_semantic_clusters": 2,
+      "reproduced_candidate_semantic_clusters": 5,
+      "reproduced_positive_strategy_count": 5,
+      "ring_candidate_semantic_clusters": 7,
+      "ring_cases_total": 60.0,
+      "ring_completeness_note": "",
+      "ring_differential_cases": 7.0,
+      "ring_duration_seconds": 1763.7056633979664,
+      "ring_execution_success_cases": 0.0,
+      "ring_labels_considered": "r2,r1",
+      "ring_only_positive_strategy_count": 2,
+      "ring_positive_strategy_count": 7,
+      "ring_rest_available_collections": 19,
+      "ring_rest_collection_availability_ratio": 0.95,
+      "ring_rest_total_collections": 20,
+      "ring_run": "wp5-topology-ring-full-seed-9404-r1",
+      "ring_state_delta_cases": 11.0,
+      "ring_status": "completed",
+      "ring_time_to_first_differential_seconds": 183.0,
+      "ring_unique_state_delta_signatures": 10.0,
+      "seed": 9404,
+      "shared_strategy_count": 60,
+      "standard_candidate_semantic_clusters": 23,
+      "standard_cases_total": 60.0,
+      "standard_differential_cases": 23.0,
+      "standard_duration_seconds": 1558.6518570149783,
+      "standard_execution_success_cases": 8.0,
+      "standard_only_candidate_semantic_cluster_ids": "SC-1313533d0fd06c14|SC-2595707c47e722d0|SC-363d89a56da63021|SC-36629e0449a1147a|SC-3869a5eb79d12854|SC-78513bb8946655eb|SC-7b288e7bd75ee2c6|SC-88b9d7d5805f668c|SC-a995d31c262d88cf|SC-b811185cbfb4434a|SC-bbbb8ad1ef3f1fb3|SC-bbcfa4cfdbd63d62|SC-bef7fa7e3a915c7e|SC-c53ea1dfe39b70fd|SC-d19ed130b672bff4|SC-dd7458b88d44875b|SC-de3b62bb0fa3fc52|SC-fe4d6421ed64c748",
+      "standard_only_candidate_semantic_clusters": 18,
+      "standard_only_positive_strategy_count": 18,
+      "standard_positive_reproduction_rate_in_ring": 0.21739130434782608,
+      "standard_positive_strategy_count": 23,
+      "standard_rest_available_collections": 82,
+      "standard_rest_collection_availability_ratio": 1.0,
+      "standard_rest_total_collections": 82,
+      "standard_run": "wp3-formal-full-seed-9404-r1",
+      "standard_state_delta_cases": 25.0,
+      "standard_status": "completed",
+      "standard_time_to_first_differential_seconds": 72.0,
+      "standard_unique_state_delta_signatures": 21.0
+    },
+    {
+      "_ring_only_details": [
+        {
+          "ring_case_numbers": [
+            38
+          ],
+          "seed": 9405,
+          "standard_case_numbers": [
+            38
+          ],
+          "strategy": "[0,of_features_reply,*,BUILD,type=(of_flow_modify_strict)&val=({'xid': '0x94379836', 'cookie': '0x5fefac3ea7472876', 'cookie_mask': '0x9edbf8d61002621d', 'table_id': '0x1f', 'idle_timeout': '0xce46', 'hard_timeout': '0xac37', 'priority': '0x9723', 'buffer_id': '0xf48037b1', 'out_port': '0x32571d2d', 'out_group': '0x5d849eb9', 'flags': '0xf83', 'match': {'match': {'oxm_list': [{'eth_dst': '[16, 53, 233, 119, 63, 104]', 'ipv6_nd_target': 'fabca2179fd368613671dc7e2bf4ceba', 'vlan_vid': '0x1e6f'}]}}, 'instructions': [{}]})]",
+          "strategy_id": "6d5e1e8a4812f7b7"
+        },
+        {
+          "ring_case_numbers": [
+            7
+          ],
+          "seed": 9405,
+          "standard_case_numbers": [
+            7
+          ],
+          "strategy": "[0,of_features_reply,*,BUILD,type=(of_queue_stats_reply)&val=({'xid': '0x2454d8c5', 'flags': '0xeae9', 'entries': [{}]})]",
+          "strategy_id": "ec246a5674916cf6"
+        },
+        {
+          "ring_case_numbers": [
+            45
+          ],
+          "seed": 9405,
+          "standard_case_numbers": [
+            45
+          ],
+          "strategy": "[0,of_features_reply,*,DELAY,s=1]",
+          "strategy_id": "1c0571d2bfc66f00"
+        }
+      ],
+      "candidate_cluster_reproduction_rate": 0.2727272727272727,
+      "delta_differential_cases_ring_minus_standard": -13.0,
+      "delta_duration_seconds_ring_minus_standard": 243.02921246096957,
+      "delta_execution_success_cases_ring_minus_standard": -11.0,
+      "delta_rest_collection_availability_ratio_ring_minus_standard": -0.06568712186689707,
+      "delta_state_delta_cases_ring_minus_standard": -10.0,
+      "delta_time_to_first_differential_seconds_ring_minus_standard": 111.0,
+      "delta_unique_state_delta_signatures_ring_minus_standard": -7.0,
+      "minimum_ring_cases": 60,
+      "newly_observed_ring_only_candidate_semantic_cluster_ids": "SC-03c6edfec15cc471|SC-11ffaa0d90322d5d|SC-d032d4adbd73fc36",
+      "newly_observed_ring_only_candidate_semantic_clusters": 3,
+      "reproduced_candidate_semantic_clusters": 6,
+      "reproduced_positive_strategy_count": 6,
+      "ring_candidate_semantic_clusters": 9,
+      "ring_cases_total": 60.0,
+      "ring_completeness_note": "",
+      "ring_differential_cases": 9.0,
+      "ring_duration_seconds": 1788.6772237279802,
+      "ring_execution_success_cases": 0.0,
+      "ring_labels_considered": "r2,r1",
+      "ring_only_positive_strategy_count": 3,
+      "ring_positive_strategy_count": 9,
+      "ring_rest_available_collections": 24,
+      "ring_rest_collection_availability_ratio": 0.9230769230769231,
+      "ring_rest_total_collections": 26,
+      "ring_run": "wp5-topology-ring-full-seed-9405-r1",
+      "ring_state_delta_cases": 13.0,
+      "ring_status": "completed",
+      "ring_time_to_first_differential_seconds": 183.0,
+      "ring_unique_state_delta_signatures": 13.0,
+      "seed": 9405,
+      "shared_strategy_count": 60,
+      "standard_candidate_semantic_clusters": 22,
+      "standard_cases_total": 60.0,
+      "standard_differential_cases": 22.0,
+      "standard_duration_seconds": 1545.6480112670106,
+      "standard_execution_success_cases": 11.0,
+      "standard_only_candidate_semantic_cluster_ids": "SC-0c2c4d715bde03f7|SC-3a4099a4da8f4c91|SC-40432714704b3a66|SC-433ecb256a2bfd19|SC-45de2303d46f2369|SC-4839672d8af96d40|SC-578cda644fef4619|SC-664862c0e9e34974|SC-81134850df3bf913|SC-9299aeb86c56c5fa|SC-9ca625a47326b2e8|SC-a784c73f2129173b|SC-aa11ec96c9da029c|SC-c44c650108b64357|SC-c565699cab6a23f9|SC-eb5eea2596e9c912",
+      "standard_only_candidate_semantic_clusters": 16,
+      "standard_only_positive_strategy_count": 16,
+      "standard_positive_reproduction_rate_in_ring": 0.2727272727272727,
+      "standard_positive_strategy_count": 22,
+      "standard_rest_available_collections": 88,
+      "standard_rest_collection_availability_ratio": 0.9887640449438202,
+      "standard_rest_total_collections": 89,
+      "standard_run": "wp3-formal-full-seed-9405-r1",
+      "standard_state_delta_cases": 23.0,
+      "standard_status": "completed",
+      "standard_time_to_first_differential_seconds": 72.0,
+      "standard_unique_state_delta_signatures": 20.0
+    },
+    {
+      "_ring_only_details": [
+        {
+          "ring_case_numbers": [
+            18
+          ],
+          "seed": 9406,
+          "standard_case_numbers": [
+            18
+          ],
+          "strategy": "[0,of_packet_in,*,MOD,field=(match.match.oxm_list.ipv6_nd_sll)&val=([20, 147, 93, 50, 161, 62])]",
+          "strategy_id": "875009738b1d4766"
+        }
+      ],
+      "candidate_cluster_reproduction_rate": 0.15789473684210525,
+      "delta_differential_cases_ring_minus_standard": -15.0,
+      "delta_duration_seconds_ring_minus_standard": 166.75984957496985,
+      "delta_execution_success_cases_ring_minus_standard": -6.0,
+      "delta_rest_collection_availability_ratio_ring_minus_standard": -0.11111111111111116,
+      "delta_state_delta_cases_ring_minus_standard": -12.0,
+      "delta_time_to_first_differential_seconds_ring_minus_standard": 410.0,
+      "delta_unique_state_delta_signatures_ring_minus_standard": -12.0,
+      "minimum_ring_cases": 60,
+      "newly_observed_ring_only_candidate_semantic_cluster_ids": "SC-310c4139284b4e2a",
+      "newly_observed_ring_only_candidate_semantic_clusters": 1,
+      "reproduced_candidate_semantic_clusters": 3,
+      "reproduced_positive_strategy_count": 3,
+      "ring_candidate_semantic_clusters": 4,
+      "ring_cases_total": 60.0,
+      "ring_completeness_note": "",
+      "ring_differential_cases": 4.0,
+      "ring_duration_seconds": 1742.1617230299744,
+      "ring_execution_success_cases": 0.0,
+      "ring_labels_considered": "r2,r1",
+      "ring_only_positive_strategy_count": 1,
+      "ring_positive_strategy_count": 4,
+      "ring_rest_available_collections": 16,
+      "ring_rest_collection_availability_ratio": 0.8888888888888888,
+      "ring_rest_total_collections": 18,
+      "ring_run": "wp5-topology-ring-full-seed-9406-r1",
+      "ring_state_delta_cases": 10.0,
+      "ring_status": "completed",
+      "ring_time_to_first_differential_seconds": 482.0,
+      "ring_unique_state_delta_signatures": 8.0,
+      "seed": 9406,
+      "shared_strategy_count": 60,
+      "standard_candidate_semantic_clusters": 19,
+      "standard_cases_total": 60.0,
+      "standard_differential_cases": 19.0,
+      "standard_duration_seconds": 1575.4018734550045,
+      "standard_execution_success_cases": 6.0,
+      "standard_only_candidate_semantic_cluster_ids": "SC-019f244f124e3ca8|SC-03dffe1b980cd0c1|SC-06445aacf34d5396|SC-1cbfa8c07fa74b76|SC-294717b392d4dbb7|SC-2a467643f778f808|SC-2bfa83cbebd60ef6|SC-37d128dfb86bbd67|SC-63b1f31fde2e36d0|SC-92214e8642edf818|SC-9474ab4b48ba3616|SC-ae16e188cc7377c1|SC-afa2c694d54593a8|SC-b1b5c9898b4688c9|SC-e0c74f1f06123bf8|SC-fc901ee49bc827f0",
+      "standard_only_candidate_semantic_clusters": 16,
+      "standard_only_positive_strategy_count": 16,
+      "standard_positive_reproduction_rate_in_ring": 0.15789473684210525,
+      "standard_positive_strategy_count": 19,
+      "standard_rest_available_collections": 75,
+      "standard_rest_collection_availability_ratio": 1.0,
+      "standard_rest_total_collections": 75,
+      "standard_run": "wp3-formal-full-seed-9406-r1",
+      "standard_state_delta_cases": 22.0,
+      "standard_status": "completed",
+      "standard_time_to_first_differential_seconds": 72.0,
+      "standard_unique_state_delta_signatures": 20.0
+    },
+    {
+      "_ring_only_details": [
+        {
+          "ring_case_numbers": [
+            7
+          ],
+          "seed": 9407,
+          "standard_case_numbers": [
+            7
+          ],
+          "strategy": "[0,of_features_reply,*,BUILD,type=(of_group_desc_stats_request)&val=({'xid': '0xd1d0bcd2', 'flags': '0xa066'})]",
+          "strategy_id": "1a2c8d1ead5c7179"
+        }
+      ],
+      "candidate_cluster_reproduction_rate": 0.36363636363636365,
+      "delta_differential_cases_ring_minus_standard": -6.0,
+      "delta_duration_seconds_ring_minus_standard": 111.90481417399133,
+      "delta_execution_success_cases_ring_minus_standard": -1.0,
+      "delta_rest_collection_availability_ratio_ring_minus_standard": -0.16666666666666663,
+      "delta_state_delta_cases_ring_minus_standard": -6.0,
+      "delta_time_to_first_differential_seconds_ring_minus_standard": 112.0,
+      "delta_unique_state_delta_signatures_ring_minus_standard": -5.0,
+      "minimum_ring_cases": 60,
+      "newly_observed_ring_only_candidate_semantic_cluster_ids": "SC-9f306aa93d445515",
+      "newly_observed_ring_only_candidate_semantic_clusters": 1,
+      "reproduced_candidate_semantic_clusters": 4,
+      "reproduced_positive_strategy_count": 4,
+      "ring_candidate_semantic_clusters": 5,
+      "ring_cases_total": 60.0,
+      "ring_completeness_note": "",
+      "ring_differential_cases": 5.0,
+      "ring_duration_seconds": 1748.3910460129846,
+      "ring_execution_success_cases": 1.0,
+      "ring_labels_considered": "r2,r1",
+      "ring_only_positive_strategy_count": 1,
+      "ring_positive_strategy_count": 5,
+      "ring_rest_available_collections": 15,
+      "ring_rest_collection_availability_ratio": 0.8333333333333334,
+      "ring_rest_total_collections": 18,
+      "ring_run": "wp5-topology-ring-full-seed-9407-r1",
+      "ring_state_delta_cases": 8.0,
+      "ring_status": "completed",
+      "ring_time_to_first_differential_seconds": 183.0,
+      "ring_unique_state_delta_signatures": 8.0,
+      "seed": 9407,
+      "shared_strategy_count": 60,
+      "standard_candidate_semantic_clusters": 11,
+      "standard_cases_total": 60.0,
+      "standard_differential_cases": 11.0,
+      "standard_duration_seconds": 1636.4862318389933,
+      "standard_execution_success_cases": 2.0,
+      "standard_only_candidate_semantic_cluster_ids": "SC-0d10a40455f85bdb|SC-2fc07e6cd4009c1a|SC-3c656ad50ca6bb51|SC-5ab1a5a5be917699|SC-8e4886a83d0af3fd|SC-91c1f4884852dfe2|SC-93aac04749474aa2",
+      "standard_only_candidate_semantic_clusters": 7,
+      "standard_only_positive_strategy_count": 7,
+      "standard_positive_reproduction_rate_in_ring": 0.36363636363636365,
+      "standard_positive_strategy_count": 11,
+      "standard_rest_available_collections": 43,
+      "standard_rest_collection_availability_ratio": 1.0,
+      "standard_rest_total_collections": 43,
+      "standard_run": "wp3-formal-full-seed-9407-r1",
+      "standard_state_delta_cases": 14.0,
+      "standard_status": "completed",
+      "standard_time_to_first_differential_seconds": 71.0,
+      "standard_unique_state_delta_signatures": 13.0
+    },
+    {
+      "_ring_only_details": [],
+      "candidate_cluster_reproduction_rate": 0.8,
+      "delta_differential_cases_ring_minus_standard": -1.0,
+      "delta_duration_seconds_ring_minus_standard": 135.88709705803194,
+      "delta_execution_success_cases_ring_minus_standard": -2.0,
+      "delta_rest_collection_availability_ratio_ring_minus_standard": -0.0524475524475525,
+      "delta_state_delta_cases_ring_minus_standard": -3.0,
+      "delta_time_to_first_differential_seconds_ring_minus_standard": 24.0,
+      "delta_unique_state_delta_signatures_ring_minus_standard": -4.0,
+      "minimum_ring_cases": 60,
+      "newly_observed_ring_only_candidate_semantic_cluster_ids": "",
+      "newly_observed_ring_only_candidate_semantic_clusters": 0,
+      "reproduced_candidate_semantic_clusters": 4,
+      "reproduced_positive_strategy_count": 4,
+      "ring_candidate_semantic_clusters": 4,
+      "ring_cases_total": 60.0,
+      "ring_completeness_note": "",
+      "ring_differential_cases": 4.0,
+      "ring_duration_seconds": 1748.9640230070218,
+      "ring_execution_success_cases": 0.0,
+      "ring_labels_considered": "r2,r1",
+      "ring_only_positive_strategy_count": 0,
+      "ring_positive_strategy_count": 4,
+      "ring_rest_available_collections": 10,
+      "ring_rest_collection_availability_ratio": 0.9090909090909091,
+      "ring_rest_total_collections": 11,
+      "ring_run": "wp5-topology-ring-full-seed-9408-r2",
+      "ring_state_delta_cases": 6.0,
+      "ring_status": "completed",
+      "ring_time_to_first_differential_seconds": 184.0,
+      "ring_unique_state_delta_signatures": 5.0,
+      "seed": 9408,
+      "shared_strategy_count": 60,
+      "standard_candidate_semantic_clusters": 5,
+      "standard_cases_total": 60.0,
+      "standard_differential_cases": 5.0,
+      "standard_duration_seconds": 1613.0769259489898,
+      "standard_execution_success_cases": 2.0,
+      "standard_only_candidate_semantic_cluster_ids": "SC-4eb4a5ba7d34bcbf",
+      "standard_only_candidate_semantic_clusters": 1,
+      "standard_only_positive_strategy_count": 1,
+      "standard_positive_reproduction_rate_in_ring": 0.8,
+      "standard_positive_strategy_count": 5,
+      "standard_rest_available_collections": 25,
+      "standard_rest_collection_availability_ratio": 0.9615384615384616,
+      "standard_rest_total_collections": 26,
+      "standard_run": "wp3-formal-full-seed-9408-r1",
+      "standard_state_delta_cases": 9.0,
+      "standard_status": "completed",
+      "standard_time_to_first_differential_seconds": 160.0,
+      "standard_unique_state_delta_signatures": 9.0
+    },
+    {
+      "_ring_only_details": [],
+      "candidate_cluster_reproduction_rate": 0.3333333333333333,
+      "delta_differential_cases_ring_minus_standard": -6.0,
+      "delta_duration_seconds_ring_minus_standard": 108.30870292702457,
+      "delta_execution_success_cases_ring_minus_standard": 0.0,
+      "delta_rest_collection_availability_ratio_ring_minus_standard": -0.09885057471264369,
+      "delta_state_delta_cases_ring_minus_standard": -5.0,
+      "delta_time_to_first_differential_seconds_ring_minus_standard": 113.0,
+      "delta_unique_state_delta_signatures_ring_minus_standard": -2.0,
+      "minimum_ring_cases": 60,
+      "newly_observed_ring_only_candidate_semantic_cluster_ids": "",
+      "newly_observed_ring_only_candidate_semantic_clusters": 0,
+      "reproduced_candidate_semantic_clusters": 3,
+      "reproduced_positive_strategy_count": 3,
+      "ring_candidate_semantic_clusters": 3,
+      "ring_cases_total": 60.0,
+      "ring_completeness_note": "",
+      "ring_differential_cases": 3.0,
+      "ring_duration_seconds": 1715.7429519370198,
+      "ring_execution_success_cases": 1.0,
+      "ring_labels_considered": "r2,r1",
+      "ring_only_positive_strategy_count": 0,
+      "ring_positive_strategy_count": 3,
+      "ring_rest_available_collections": 13,
+      "ring_rest_collection_availability_ratio": 0.8666666666666667,
+      "ring_rest_total_collections": 15,
+      "ring_run": "wp5-topology-ring-full-seed-9409-r1",
+      "ring_state_delta_cases": 7.0,
+      "ring_status": "completed",
+      "ring_time_to_first_differential_seconds": 184.0,
+      "ring_unique_state_delta_signatures": 7.0,
+      "seed": 9409,
+      "shared_strategy_count": 60,
+      "standard_candidate_semantic_clusters": 9,
+      "standard_cases_total": 60.0,
+      "standard_differential_cases": 9.0,
+      "standard_duration_seconds": 1607.4342490099953,
+      "standard_execution_success_cases": 1.0,
+      "standard_only_candidate_semantic_cluster_ids": "SC-15759d64a9042328|SC-416322b709d5a15e|SC-687b5d1fbbe18e36|SC-99a0d5d6fc594185|SC-a232d4c6d0fc0a8b|SC-d8b3771e77409385",
+      "standard_only_candidate_semantic_clusters": 6,
+      "standard_only_positive_strategy_count": 6,
+      "standard_positive_reproduction_rate_in_ring": 0.3333333333333333,
+      "standard_positive_strategy_count": 9,
+      "standard_rest_available_collections": 28,
+      "standard_rest_collection_availability_ratio": 0.9655172413793104,
+      "standard_rest_total_collections": 29,
+      "standard_run": "wp3-formal-full-seed-9409-r1",
+      "standard_state_delta_cases": 12.0,
+      "standard_status": "completed",
+      "standard_time_to_first_differential_seconds": 71.0,
+      "standard_unique_state_delta_signatures": 9.0
+    },
+    {
+      "_ring_only_details": [],
+      "candidate_cluster_reproduction_rate": 0.5555555555555556,
+      "delta_differential_cases_ring_minus_standard": -4.0,
+      "delta_duration_seconds_ring_minus_standard": 135.47080452402588,
+      "delta_execution_success_cases_ring_minus_standard": -3.0,
+      "delta_rest_collection_availability_ratio_ring_minus_standard": -0.03547297297297303,
+      "delta_state_delta_cases_ring_minus_standard": -5.0,
+      "delta_time_to_first_differential_seconds_ring_minus_standard": 22.0,
+      "delta_unique_state_delta_signatures_ring_minus_standard": -6.0,
+      "minimum_ring_cases": 60,
+      "newly_observed_ring_only_candidate_semantic_cluster_ids": "",
+      "newly_observed_ring_only_candidate_semantic_clusters": 0,
+      "reproduced_candidate_semantic_clusters": 5,
+      "reproduced_positive_strategy_count": 5,
+      "ring_candidate_semantic_clusters": 5,
+      "ring_cases_total": 60.0,
+      "ring_completeness_note": "",
+      "ring_differential_cases": 5.0,
+      "ring_duration_seconds": 1752.4507568490226,
+      "ring_execution_success_cases": 0.0,
+      "ring_labels_considered": "r2,r1",
+      "ring_only_positive_strategy_count": 0,
+      "ring_positive_strategy_count": 5,
+      "ring_rest_available_collections": 15,
+      "ring_rest_collection_availability_ratio": 0.9375,
+      "ring_rest_total_collections": 16,
+      "ring_run": "wp5-topology-ring-full-seed-9410-r1",
+      "ring_state_delta_cases": 7.0,
+      "ring_status": "completed",
+      "ring_time_to_first_differential_seconds": 183.0,
+      "ring_unique_state_delta_signatures": 6.0,
+      "seed": 9410,
+      "shared_strategy_count": 60,
+      "standard_candidate_semantic_clusters": 9,
+      "standard_cases_total": 60.0,
+      "standard_differential_cases": 9.0,
+      "standard_duration_seconds": 1616.9799523249967,
+      "standard_execution_success_cases": 3.0,
+      "standard_only_candidate_semantic_cluster_ids": "SC-03dffe1b980cd0c1|SC-8719ceb6c8d685f8|SC-d92d56a6587d6d35|SC-e10abf411a2b38c0",
+      "standard_only_candidate_semantic_clusters": 4,
+      "standard_only_positive_strategy_count": 4,
+      "standard_positive_reproduction_rate_in_ring": 0.5555555555555556,
+      "standard_positive_strategy_count": 9,
+      "standard_rest_available_collections": 36,
+      "standard_rest_collection_availability_ratio": 0.972972972972973,
+      "standard_rest_total_collections": 37,
+      "standard_run": "wp3-formal-full-seed-9410-r1",
+      "standard_state_delta_cases": 12.0,
+      "standard_status": "completed",
+      "standard_time_to_first_differential_seconds": 161.0,
+      "standard_unique_state_delta_signatures": 12.0
+    }
+  ],
+  "summary": {
+    "candidate_cluster_reproduction": {
+      "definition": "same-seed intersection of candidate=True semantic clusters divided by standard-topology candidate=True semantic clusters",
+      "interpretation": "candidate-signal reproduction only; no cluster is a confirmed finding without further validation",
+      "macro_mean_reproduction_rate": 0.3519252016734854,
+      "micro_reproduction_rate": 0.29411764705882354,
+      "newly_observed_ring_only_unique_cluster_ids": [
+        "SC-0249e78d1cbbc969",
+        "SC-03c6edfec15cc471",
+        "SC-11ffaa0d90322d5d",
+        "SC-310c4139284b4e2a",
+        "SC-9f306aa93d445515",
+        "SC-a252fd09237cbba8",
+        "SC-ab6c94d0902b2466",
+        "SC-d032d4adbd73fc36",
+        "SC-ed71639e9b1b2df6"
+      ],
+      "newly_observed_ring_only_unique_clusters": 9,
+      "reproduced_cluster_occurrences": 45,
+      "standard_cluster_occurrences": 153
+    },
+    "completed_pairs": 10,
+    "differential_cases": {
+      "max_delta_ring_minus_standard": -1.0,
+      "mean_delta_ring_minus_standard": -9.8,
+      "median_delta_ring_minus_standard": -12.0,
+      "min_delta_ring_minus_standard": -16.0,
+      "ring_mean": 5.5,
+      "standard_mean": 15.3
+    },
+    "duration_seconds": {
+      "max_delta_ring_minus_standard": 243.02921246096957,
+      "mean_delta_ring_minus_standard": 161.90149702050257,
+      "median_delta_ring_minus_standard": 162.78617564401065,
+      "min_delta_ring_minus_standard": 108.30870292702457,
+      "ring_mean": 1754.755435566898,
+      "standard_mean": 1592.8539385463955
+    },
+    "execution_success_cases": {
+      "max_delta_ring_minus_standard": 0.0,
+      "mean_delta_ring_minus_standard": -4.9,
+      "median_delta_ring_minus_standard": -5.5,
+      "min_delta_ring_minus_standard": -11.0,
+      "ring_mean": 0.2,
+      "standard_mean": 5.1
+    },
+    "newly_observed_ring_only_differences": [
+      {
+        "ring_case_numbers": [
+          7
+        ],
+        "seed": 9401,
+        "standard_case_numbers": [
+          7
+        ],
+        "strategy": "[0,of_features_reply,*,DUP,n=2]",
+        "strategy_id": "7fe72211ca2977df"
+      },
+      {
+        "ring_case_numbers": [
+          33
+        ],
+        "seed": 9402,
+        "standard_case_numbers": [
+          33
+        ],
+        "strategy": "[0,of_packet_in,*,MOD,field=(match.match.oxm_list.mpls_label)&val=(0x3e1e2873)]",
+        "strategy_id": "2a66975a121d6eef"
+      },
+      {
+        "ring_case_numbers": [
+          7
+        ],
+        "seed": 9403,
+        "standard_case_numbers": [
+          7
+        ],
+        "strategy": "[0,of_features_reply,*,BUILD,type=(of_async_get_request)&val=({'xid': '0x615db980'})]",
+        "strategy_id": "5908effde5953332"
+      },
+      {
+        "ring_case_numbers": [
+          40
+        ],
+        "seed": 9404,
+        "standard_case_numbers": [
+          40
+        ],
+        "strategy": "[0,of_features_reply,*,BUILD,type=(of_aggregate_stats_reply)&val=({'xid': '0xddbd767a', 'flags': '0x9733', 'packet_count': '0x988fd18375d77ed9', 'byte_count': '0x2b7570b8ffe3d009', 'flow_count': '0x73f27e80'})]",
+        "strategy_id": "31bced7d0a4af5a8"
+      },
+      {
+        "ring_case_numbers": [
+          7
+        ],
+        "seed": 9404,
+        "standard_case_numbers": [
+          7
+        ],
+        "strategy": "[0,of_features_reply,*,DUP,n=2]",
+        "strategy_id": "7fe72211ca2977df"
+      },
+      {
+        "ring_case_numbers": [
+          38
+        ],
+        "seed": 9405,
+        "standard_case_numbers": [
+          38
+        ],
+        "strategy": "[0,of_features_reply,*,BUILD,type=(of_flow_modify_strict)&val=({'xid': '0x94379836', 'cookie': '0x5fefac3ea7472876', 'cookie_mask': '0x9edbf8d61002621d', 'table_id': '0x1f', 'idle_timeout': '0xce46', 'hard_timeout': '0xac37', 'priority': '0x9723', 'buffer_id': '0xf48037b1', 'out_port': '0x32571d2d', 'out_group': '0x5d849eb9', 'flags': '0xf83', 'match': {'match': {'oxm_list': [{'eth_dst': '[16, 53, 233, 119, 63, 104]', 'ipv6_nd_target': 'fabca2179fd368613671dc7e2bf4ceba', 'vlan_vid': '0x1e6f'}]}}, 'instructions': [{}]})]",
+        "strategy_id": "6d5e1e8a4812f7b7"
+      },
+      {
+        "ring_case_numbers": [
+          7
+        ],
+        "seed": 9405,
+        "standard_case_numbers": [
+          7
+        ],
+        "strategy": "[0,of_features_reply,*,BUILD,type=(of_queue_stats_reply)&val=({'xid': '0x2454d8c5', 'flags': '0xeae9', 'entries': [{}]})]",
+        "strategy_id": "ec246a5674916cf6"
+      },
+      {
+        "ring_case_numbers": [
+          45
+        ],
+        "seed": 9405,
+        "standard_case_numbers": [
+          45
+        ],
+        "strategy": "[0,of_features_reply,*,DELAY,s=1]",
+        "strategy_id": "1c0571d2bfc66f00"
+      },
+      {
+        "ring_case_numbers": [
+          18
+        ],
+        "seed": 9406,
+        "standard_case_numbers": [
+          18
+        ],
+        "strategy": "[0,of_packet_in,*,MOD,field=(match.match.oxm_list.ipv6_nd_sll)&val=([20, 147, 93, 50, 161, 62])]",
+        "strategy_id": "875009738b1d4766"
+      },
+      {
+        "ring_case_numbers": [
+          7
+        ],
+        "seed": 9407,
+        "standard_case_numbers": [
+          7
+        ],
+        "strategy": "[0,of_features_reply,*,BUILD,type=(of_group_desc_stats_request)&val=({'xid': '0xd1d0bcd2', 'flags': '0xa066'})]",
+        "strategy_id": "1a2c8d1ead5c7179"
+      }
+    ],
+    "planned_pairs": 10,
+    "rest_collection_availability_ratio": {
+      "max_delta_ring_minus_standard": -0.03547297297297303,
+      "mean_delta_ring_minus_standard": -0.07469026664445108,
+      "median_delta_ring_minus_standard": -0.0625,
+      "min_delta_ring_minus_standard": -0.16666666666666663,
+      "ring_mean": 0.9128001165501166,
+      "standard_mean": 0.9874903831945676
+    },
+    "ring_completed_runs": 10,
+    "ring_missing_or_incomplete_runs": [],
+    "state_delta_cases": {
+      "max_delta_ring_minus_standard": -3.0,
+      "mean_delta_ring_minus_standard": -8.8,
+      "median_delta_ring_minus_standard": -9.5,
+      "min_delta_ring_minus_standard": -14.0,
+      "ring_mean": 8.8,
+      "standard_mean": 17.6
+    },
+    "strategy_level_topology_recurrence": {
+      "reproduced_positive_occurrences": 45,
+      "ring_only_positive_occurrences": 10,
+      "ring_positive_newly_observed_rate": 0.18181818181818182,
+      "ring_positive_occurrences": 55,
+      "standard_only_positive_occurrences": 108,
+      "standard_positive_occurrences": 153,
+      "standard_positive_reproduction_rate_in_ring": 0.29411764705882354,
+      "unit": "matched seed-strategy occurrence"
+    },
+    "time_to_first_differential_seconds": {
+      "max_delta_ring_minus_standard": 410.0,
+      "mean_delta_ring_minus_standard": 123.9,
+      "median_delta_ring_minus_standard": 112.0,
+      "min_delta_ring_minus_standard": 22.0,
+      "ring_mean": 213.1,
+      "standard_mean": 89.2
+    },
+    "unique_state_delta_signatures": {
+      "max_delta_ring_minus_standard": -2.0,
+      "mean_delta_ring_minus_standard": -7.3,
+      "median_delta_ring_minus_standard": -7.0,
+      "min_delta_ring_minus_standard": -12.0,
+      "ring_mean": 8.2,
+      "standard_mean": 15.5
+    }
+  }
+}

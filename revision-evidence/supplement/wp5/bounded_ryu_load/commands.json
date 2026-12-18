@@ -1,0 +1,203 @@
+[
+  {
+    "argv": [
+      "docker",
+      "compose",
+      "-f",
+      "/home/ziyi/TDSC_DiffController_major_review/revision/controller_stack/compose.yaml",
+      "ps",
+      "-q",
+      "ryu"
+    ],
+    "purpose": "resolve Ryu container when --container is omitted"
+  },
+  {
+    "argv": [
+      "docker",
+      "inspect",
+      "0b59df14bcbe5984a37103dccf5aef727942d5c647bdf40d096c9049aa42a90c"
+    ],
+    "purpose": "capture controller provenance and loopback bindings"
+  },
+  {
+    "argv": [
+      "docker",
+      "stats",
+      "--no-stream",
+      "--format",
+      "{{json .}}",
+      "0b59df14bcbe5984a37103dccf5aef727942d5c647bdf40d096c9049aa42a90c"
+    ],
+    "purpose": "per-sample Ryu CPU/memory/PID measurement"
+  },
+  {
+    "implementation": "Python urllib with proxies disabled",
+    "purpose": "per-sample REST health/latency",
+    "url": "http://127.0.0.1:18080/collectswithes/switcheslist/json"
+  },
+  {
+    "endpoint": "127.0.0.1:16653",
+    "implementation": "OpenFlow 1.3 Hello/Features followed by matched EchoRequest/EchoReply RTT",
+    "purpose": "persistent OpenFlow health/latency"
+  },
+  {
+    "argv": [
+      "/usr/sbin/hping3",
+      "-S",
+      "-p",
+      "16653",
+      "-c",
+      "400",
+      "-i",
+      "u50000",
+      "127.0.0.1"
+    ],
+    "command": "/usr/sbin/hping3 -S -p 16653 -c 400 -i u50000 127.0.0.1",
+    "purpose": "controlled low-rate loopback SYN load",
+    "repeat": 1
+  },
+  {
+    "argv": [
+      "/usr/sbin/hping3",
+      "-S",
+      "-p",
+      "16653",
+      "-c",
+      "400",
+      "-i",
+      "u50000",
+      "127.0.0.1"
+    ],
+    "command": "/usr/sbin/hping3 -S -p 16653 -c 400 -i u50000 127.0.0.1",
+    "purpose": "controlled low-rate loopback SYN load",
+    "repeat": 2
+  },
+  {
+    "argv": [
+      "/usr/sbin/hping3",
+      "-S",
+      "-p",
+      "16653",
+      "-c",
+      "400",
+      "-i",
+      "u50000",
+      "127.0.0.1"
+    ],
+    "command": "/usr/sbin/hping3 -S -p 16653 -c 400 -i u50000 127.0.0.1",
+    "purpose": "controlled low-rate loopback SYN load",
+    "repeat": 3
+  },
+  {
+    "argv": [
+      "/usr/sbin/hping3",
+      "-S",
+      "-p",
+      "16653",
+      "-c",
+      "400",
+      "-i",
+      "u50000",
+      "127.0.0.1"
+    ],
+    "command": "/usr/sbin/hping3 -S -p 16653 -c 400 -i u50000 127.0.0.1",
+    "purpose": "controlled low-rate loopback SYN load",
+    "repeat": 4
+  },
+  {
+    "argv": [
+      "/usr/sbin/hping3",
+      "-S",
+      "-p",
+      "16653",
+      "-c",
+      "400",
+      "-i",
+      "u50000",
+      "127.0.0.1"
+    ],
+    "command": "/usr/sbin/hping3 -S -p 16653 -c 400 -i u50000 127.0.0.1",
+    "purpose": "controlled low-rate loopback SYN load",
+    "repeat": 5
+  },
+  {
+    "argv": [
+      "/usr/sbin/hping3",
+      "-S",
+      "-p",
+      "16653",
+      "-c",
+      "400",
+      "-i",
+      "u50000",
+      "127.0.0.1"
+    ],
+    "command": "/usr/sbin/hping3 -S -p 16653 -c 400 -i u50000 127.0.0.1",
+    "purpose": "controlled low-rate loopback SYN load",
+    "repeat": 6
+  },
+  {
+    "argv": [
+      "/usr/sbin/hping3",
+      "-S",
+      "-p",
+      "16653",
+      "-c",
+      "400",
+      "-i",
+      "u50000",
+      "127.0.0.1"
+    ],
+    "command": "/usr/sbin/hping3 -S -p 16653 -c 400 -i u50000 127.0.0.1",
+    "purpose": "controlled low-rate loopback SYN load",
+    "repeat": 7
+  },
+  {
+    "argv": [
+      "/usr/sbin/hping3",
+      "-S",
+      "-p",
+      "16653",
+      "-c",
+      "400",
+      "-i",
+      "u50000",
+      "127.0.0.1"
+    ],
+    "command": "/usr/sbin/hping3 -S -p 16653 -c 400 -i u50000 127.0.0.1",
+    "purpose": "controlled low-rate loopback SYN load",
+    "repeat": 8
+  },
+  {
+    "argv": [
+      "/usr/sbin/hping3",
+      "-S",
+      "-p",
+      "16653",
+      "-c",
+      "400",
+      "-i",
+      "u50000",
+      "127.0.0.1"
+    ],
+    "command": "/usr/sbin/hping3 -S -p 16653 -c 400 -i u50000 127.0.0.1",
+    "purpose": "controlled low-rate loopback SYN load",
+    "repeat": 9
+  },
+  {
+    "argv": [
+      "/usr/sbin/hping3",
+      "-S",
+      "-p",
+      "16653",
+      "-c",
+      "400",
+      "-i",
+      "u50000",
+      "127.0.0.1"
+    ],
+    "command": "/usr/sbin/hping3 -S -p 16653 -c 400 -i u50000 127.0.0.1",
+    "purpose": "controlled low-rate loopback SYN load",
+    "repeat": 10
+  }
+]

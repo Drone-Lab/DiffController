@@ -1,0 +1,23 @@
+{
+  "flows": [
+    {
+      "version": "OF_13",
+      "cookie": "0",
+      "tableId": "0x0",
+      "packetCount": "38",
+      "byteCount": "3236",
+      "durationSeconds": "12",
+      "durationNSeconds": "483000000",
+      "priority": "0",
+      "idleTimeoutSec": "0",
+      "hardTimeoutSec": "0",
+      "flags": "0",
+      "match": {},
+      "instructions": {
+        "instruction_apply_actions": {
+          "actions": "output=controller"
+        }
+      }
+    }
+  ]
+}

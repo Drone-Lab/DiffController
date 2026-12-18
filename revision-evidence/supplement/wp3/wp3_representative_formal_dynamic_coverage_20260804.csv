@@ -1,0 +1,5 @@
+arm,process,seed,initial_population,strategy_budget,files,statements,covered_statements,statement_percent,branches,covered_branches,run_duration_seconds,raw_data_sha256
+full,generator,9435,50,52,14,2556,1865,72.9656,981,611,1694.904355,1e63e9fc497e6798150147c2a56f1ddeab9104a1691c6828374538cfed20bab3
+full,harness,9435,50,52,16,2242,1578,70.3836,731,416,1694.904355,9989b4ef1b77673cf83b03badbd901c76bcac29b1c1e0bbc74dc760f2b3e16a9
+no_decoder,generator,9435,50,52,14,2556,1384,54.1471,981,416,1590.345992,1048b7cbfb1d0d29fba41e226c723d08d302e3205e8bc0f8cbb44b825be02c80
+no_decoder,harness,9435,50,52,16,2242,1577,70.339,731,414,1590.345992,90d51ac243a0fb8983387a5f09f01419e526f3702b77a1fb5fdd2f5cee2bd6fb

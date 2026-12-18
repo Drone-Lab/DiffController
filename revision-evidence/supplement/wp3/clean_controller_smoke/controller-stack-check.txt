@@ -1,0 +1,36 @@
+Compose configuration: OK
+ryu            running/healthy
+floodlight     running/healthy
+onos           running/healthy
+opendaylight   running/healthy
+OK   ryu image identity           sha256:515a29e9f910e0c5c3eee32e659c0cab08fbb74f4df33ca7601bd85b6da3e43d
+OK   floodlight image identity    sha256:0632dce48e444fda9b4c4ead4e1e8ec4669e48792e167ca433b5ee606174c67e
+OK   onos image identity          sha256:aa705ff67cc68c81a8c25e63bd4fd60ae3bb50696f3dc45b682423ba01addfc4
+OK   opendaylight image identity  sha256:d2d0f8724acc60f007ae9b4a61c37d5d0c4204138e31b773ab2d41649e26a745
+Accepted controller image identities: OK
+OK   Ryu custom REST              127.0.0.1:18080
+OK   Floodlight core REST         127.0.0.1:18081
+OK   ONOS REST                    127.0.0.1:18181
+OK   OpenDaylight RESTCONF        127.0.0.1:18182
+OK   Ryu OpenFlow                 127.0.0.1:16653
+OK   Floodlight OpenFlow          127.0.0.1:16654
+OK   ONOS OpenFlow                127.0.0.1:16655
+OK   OpenDaylight OpenFlow        127.0.0.1:16656
+Container privilege policy: OK
+
+NAME                                        IMAGE                                                                                            COMMAND                  SERVICE        CREATED        STATUS                 PORTS
+diffcontroller-controllers-floodlight-1     local/diffcontroller-floodlight:1.2                                                              "java -jar /opt/floo…"   floodlight     31 hours ago   Up 7 hours (healthy)   127.0.0.1:16654->6653/tcp, 127.0.0.1:18081->8080/tcp
+diffcontroller-controllers-onos-1           onosproject/onos:2.5.0@sha256:45b2562383009451fdb6a256f7c4dcfbea760652bf422a380313b233dd0e9fcd   "./bin/onos-service …"   onos           32 hours ago   Up 7 hours (healthy)   6640/tcp, 9876/tcp, 127.0.0.1:16655->6653/tcp, 127.0.0.1:18101->8101/tcp, 127.0.0.1:18181->8181/tcp
+diffcontroller-controllers-opendaylight-1   local/diffcontroller-opendaylight:0.6.2-carbon                                                   "/usr/local/bin/open…"   opendaylight   12 days ago    Up 7 hours (healthy)   127.0.0.1:16656->6653/tcp, 127.0.0.1:18102->8101/tcp, 127.0.0.1:18182->8181/tcp
+diffcontroller-controllers-ryu-1            local/diffcontroller-ryu:4.34                                                                    "ryu-manager ryu.app…"   ryu            30 hours ago   Up 7 hours (healthy)   127.0.0.1:16653->6653/tcp, 127.0.0.1:18080->8080/tcp
+
+CONTAINER                                   REPOSITORY                          TAG                 IMAGE ID            SIZE
+diffcontroller-controllers-floodlight-1     local/diffcontroller-floodlight     1.2                 0632dce48e44        284MB
+diffcontroller-controllers-onos-1           <none>                              <none>              aa705ff67cc6        816MB
+diffcontroller-controllers-opendaylight-1   local/diffcontroller-opendaylight   0.6.2-carbon        d2d0f8724acc        1.21GB
+diffcontroller-controllers-ryu-1            local/diffcontroller-ryu            4.34                515a29e9f910        165MB
+
+Controller stack validation: PASS
+Floodlight's standard v1.2 switch/port/link/host adapter smoke passed.
+Floodlight meter/static-entry dimensions remain explicitly unobservable;
+capability guards exclude them while preserving supported state dimensions.

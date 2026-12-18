@@ -1,0 +1,31 @@
+{
+  "version": "OF_13",
+  "portDesc": [
+    {
+      "portNumber": "1",
+      "hardwareAddress": "00:00:00:00:01:01",
+      "name": "s1-eth1",
+      "config": "0",
+      "state": "0",
+      "currentFeatures": "0",
+      "advertisedFeatures": "0",
+      "supportedFeatures": "0",
+      "peerFeatures": "0",
+      "currSpeed": "10000000",
+      "maxSpeed": "10000000"
+    },
+    {
+      "portNumber": "local",
+      "hardwareAddress": "00:00:00:00:01:fe",
+      "name": "s1",
+      "config": "0",
+      "state": "0",
+      "currentFeatures": "0",
+      "advertisedFeatures": "0",
+      "supportedFeatures": "0",
+      "peerFeatures": "0",
+      "currSpeed": "0",
+      "maxSpeed": "0"
+    }
+  ]
+}

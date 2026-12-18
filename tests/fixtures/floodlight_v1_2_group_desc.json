@@ -1,0 +1,19 @@
+{
+  "version": "OF_13",
+  "groupDesc": [
+    {
+      "groupType": "ALL",
+      "groupNumber": "1",
+      "buckets": [
+        {
+          "weight": "0",
+          "watchPortNumber": "any",
+          "watchGroup": "all",
+          "actions": {
+            "output": "1"
+          }
+        }
+      ]
+    }
+  ]
+}

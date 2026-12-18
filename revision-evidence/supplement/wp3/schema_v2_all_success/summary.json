@@ -1,0 +1,291 @@
+{
+  "completed_at": "2026-08-04T13:40:32Z",
+  "decoder_vectors": [
+    {
+      "decoder_vector": {
+        "floodlight": {
+          "adapter_exception_detail": "",
+          "controller": "floodlight",
+          "decoded_message_type": "OFHelloVer13|OFFeaturesReplyVer13|OFBarrierReplyVer13|OFDescStatsReplyVer13|OFMeterFeaturesStatsReplyVer13|OFGroupFeaturesStatsReplyVer13|OFPortDescStatsReplyVer13|OFTableStatsReplyVer13|OFRoleReplyVer13|OFGroupDescStatsReplyVer13|OFGroupStatsReplyVer13|OFMeterConfigStatsReplyVer13|OFMeterStatsReplyVer13|OFFlowStatsReplyVer13|OFPortStatsReplyVer13|OFQueueStatsReplyVer13|OFGetConfigReplyVer13|OFPortStatusVer13|OFEchoRequestVer13|OFEchoReplyVer13|OFFlowRemovedVer13|OFPacketInVer13|OFAsyncGetReplyVer13",
+          "failing_message_index": null,
+          "failing_message_type": "",
+          "legacy_result": [
+            "succeed",
+            "",
+            "None",
+            "",
+            "OFHelloVer13|OFFeaturesReplyVer13|OFBarrierReplyVer13|OFDescStatsReplyVer13|OFMeterFeaturesStatsReplyVer13|OFGroupFeaturesStatsReplyVer13|OFPortDescStatsReplyVer13|OFTableStatsReplyVer13|OFRoleReplyVer13|OFGroupDescStatsReplyVer13|OFGroupStatsReplyVer13|OFMeterConfigStatsReplyVer13|OFMeterStatsReplyVer13|OFFlowStatsReplyVer13|OFPortStatsReplyVer13|OFQueueStatsReplyVer13|OFGetConfigReplyVer13|OFPortStatusVer13|OFEchoRequestVer13|OFEchoReplyVer13|OFFlowRemovedVer13|OFPacketInVer13|OFAsyncGetReplyVer13"
+          ],
+          "normalized_exception_family": "none",
+          "parse_status": "success"
+        },
+        "onos": {
+          "adapter_exception_detail": "",
+          "controller": "onos",
+          "decoded_message_type": "OFHelloVer13|OFFeaturesReplyVer13|OFBarrierReplyVer13|OFDescStatsReplyVer13|OFMeterFeaturesStatsReplyVer13|OFGroupFeaturesStatsReplyVer13|OFPortDescStatsReplyVer13|OFTableStatsReplyVer13|OFRoleReplyVer13|OFGroupDescStatsReplyVer13|OFGroupStatsReplyVer13|OFMeterConfigStatsReplyVer13|OFMeterStatsReplyVer13|OFFlowStatsReplyVer13|OFPortStatsReplyVer13|OFQueueStatsReplyVer13|OFGetConfigReplyVer13|OFPortStatusVer13|OFEchoRequestVer13|OFEchoReplyVer13|OFFlowRemovedVer13|OFPacketInVer13|OFAsyncGetReplyVer13",
+          "failing_message_index": null,
+          "failing_message_type": "",
+          "legacy_result": [
+            "succeed",
+            "",
+            "None",
+            "",
+            "OFHelloVer13|OFFeaturesReplyVer13|OFBarrierReplyVer13|OFDescStatsReplyVer13|OFMeterFeaturesStatsReplyVer13|OFGroupFeaturesStatsReplyVer13|OFPortDescStatsReplyVer13|OFTableStatsReplyVer13|OFRoleReplyVer13|OFGroupDescStatsReplyVer13|OFGroupStatsReplyVer13|OFMeterConfigStatsReplyVer13|OFMeterStatsReplyVer13|OFFlowStatsReplyVer13|OFPortStatsReplyVer13|OFQueueStatsReplyVer13|OFGetConfigReplyVer13|OFPortStatusVer13|OFEchoRequestVer13|OFEchoReplyVer13|OFFlowRemovedVer13|OFPacketInVer13|OFAsyncGetReplyVer13"
+          ],
+          "normalized_exception_family": "none",
+          "parse_status": "success"
+        },
+        "opendaylight": {
+          "adapter_exception_detail": "",
+          "controller": "opendaylight",
+          "decoded_message_type": "HelloMessage|GetFeaturesOutput|BarrierOutput|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|RoleRequestOutput|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|GetConfigOutput|PortStatusMessage|EchoRequestMessage|EchoOutput|FlowRemovedMessage|PacketInMessage|GetAsyncOutput",
+          "failing_message_index": null,
+          "failing_message_type": "",
+          "legacy_result": [
+            "succeed",
+            "",
+            "None",
+            "",
+            "HelloMessage|GetFeaturesOutput|BarrierOutput|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|RoleRequestOutput|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|GetConfigOutput|PortStatusMessage|EchoRequestMessage|EchoOutput|FlowRemovedMessage|PacketInMessage|GetAsyncOutput"
+          ],
+          "normalized_exception_family": "none",
+          "parse_status": "success"
+        },
+        "ryu": {
+          "adapter_exception_detail": "",
+          "controller": "ryu",
+          "decoded_message_type": "OFPHello|OFPSwitchFeatures|OFPBarrierReply|OFPDescStatsReply|OFPMeterFeaturesStatsReply|OFPGroupFeaturesStatsReply|OFPPortDescStatsReply|OFPTableStatsReply|OFPRoleReply|OFPGroupDescStatsReply|OFPGroupStatsReply|OFPMeterConfigStatsReply|OFPMeterStatsReply|OFPFlowStatsReply|OFPPortStatsReply|OFPQueueStatsReply|OFPGetConfigReply|OFPPortStatus|OFPEchoRequest|OFPEchoReply|OFPFlowRemoved|OFPPacketIn|OFPGetAsyncReply",
+          "failing_message_index": null,
+          "failing_message_type": "",
+          "legacy_result": [
+            "succeed",
+            "",
+            "None",
+            "",
+            "OFPHello|OFPSwitchFeatures|OFPBarrierReply|OFPDescStatsReply|OFPMeterFeaturesStatsReply|OFPGroupFeaturesStatsReply|OFPPortDescStatsReply|OFPTableStatsReply|OFPRoleReply|OFPGroupDescStatsReply|OFPGroupStatsReply|OFPMeterConfigStatsReply|OFPMeterStatsReply|OFPFlowStatsReply|OFPPortStatsReply|OFPQueueStatsReply|OFPGetConfigReply|OFPPortStatus|OFPEchoRequest|OFPEchoReply|OFPFlowRemoved|OFPPacketIn|OFPGetAsyncReply"
+          ],
+          "normalized_exception_family": "none",
+          "parse_status": "success"
+        }
+      },
+      "discrepancy_predicate": "all_success",
+      "exception_families_diagnostic_only": true,
+      "parse_status_vector": {
+        "floodlight": "success",
+        "onos": "success",
+        "opendaylight": "success",
+        "ryu": "success"
+      },
+      "repeat": 1,
+      "selection_basis": "parse_status_vector_only"
+    },
+    {
+      "decoder_vector": {
+        "floodlight": {
+          "adapter_exception_detail": "",
+          "controller": "floodlight",
+          "decoded_message_type": "OFHelloVer13|OFFeaturesReplyVer13|OFBarrierReplyVer13|OFDescStatsReplyVer13|OFMeterFeaturesStatsReplyVer13|OFGroupFeaturesStatsReplyVer13|OFPortDescStatsReplyVer13|OFTableStatsReplyVer13|OFRoleReplyVer13|OFGroupDescStatsReplyVer13|OFGroupStatsReplyVer13|OFMeterConfigStatsReplyVer13|OFMeterStatsReplyVer13|OFFlowStatsReplyVer13|OFPortStatsReplyVer13|OFQueueStatsReplyVer13|OFGetConfigReplyVer13|OFPortStatusVer13|OFEchoRequestVer13|OFEchoReplyVer13|OFFlowRemovedVer13|OFPacketInVer13|OFAsyncGetReplyVer13",
+          "failing_message_index": null,
+          "failing_message_type": "",
+          "legacy_result": [
+            "succeed",
+            "",
+            "None",
+            "",
+            "OFHelloVer13|OFFeaturesReplyVer13|OFBarrierReplyVer13|OFDescStatsReplyVer13|OFMeterFeaturesStatsReplyVer13|OFGroupFeaturesStatsReplyVer13|OFPortDescStatsReplyVer13|OFTableStatsReplyVer13|OFRoleReplyVer13|OFGroupDescStatsReplyVer13|OFGroupStatsReplyVer13|OFMeterConfigStatsReplyVer13|OFMeterStatsReplyVer13|OFFlowStatsReplyVer13|OFPortStatsReplyVer13|OFQueueStatsReplyVer13|OFGetConfigReplyVer13|OFPortStatusVer13|OFEchoRequestVer13|OFEchoReplyVer13|OFFlowRemovedVer13|OFPacketInVer13|OFAsyncGetReplyVer13"
+          ],
+          "normalized_exception_family": "none",
+          "parse_status": "success"
+        },
+        "onos": {
+          "adapter_exception_detail": "",
+          "controller": "onos",
+          "decoded_message_type": "OFHelloVer13|OFFeaturesReplyVer13|OFBarrierReplyVer13|OFDescStatsReplyVer13|OFMeterFeaturesStatsReplyVer13|OFGroupFeaturesStatsReplyVer13|OFPortDescStatsReplyVer13|OFTableStatsReplyVer13|OFRoleReplyVer13|OFGroupDescStatsReplyVer13|OFGroupStatsReplyVer13|OFMeterConfigStatsReplyVer13|OFMeterStatsReplyVer13|OFFlowStatsReplyVer13|OFPortStatsReplyVer13|OFQueueStatsReplyVer13|OFGetConfigReplyVer13|OFPortStatusVer13|OFEchoRequestVer13|OFEchoReplyVer13|OFFlowRemovedVer13|OFPacketInVer13|OFAsyncGetReplyVer13",
+          "failing_message_index": null,
+          "failing_message_type": "",
+          "legacy_result": [
+            "succeed",
+            "",
+            "None",
+            "",
+            "OFHelloVer13|OFFeaturesReplyVer13|OFBarrierReplyVer13|OFDescStatsReplyVer13|OFMeterFeaturesStatsReplyVer13|OFGroupFeaturesStatsReplyVer13|OFPortDescStatsReplyVer13|OFTableStatsReplyVer13|OFRoleReplyVer13|OFGroupDescStatsReplyVer13|OFGroupStatsReplyVer13|OFMeterConfigStatsReplyVer13|OFMeterStatsReplyVer13|OFFlowStatsReplyVer13|OFPortStatsReplyVer13|OFQueueStatsReplyVer13|OFGetConfigReplyVer13|OFPortStatusVer13|OFEchoRequestVer13|OFEchoReplyVer13|OFFlowRemovedVer13|OFPacketInVer13|OFAsyncGetReplyVer13"
+          ],
+          "normalized_exception_family": "none",
+          "parse_status": "success"
+        },
+        "opendaylight": {
+          "adapter_exception_detail": "",
+          "controller": "opendaylight",
+          "decoded_message_type": "HelloMessage|GetFeaturesOutput|BarrierOutput|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|RoleRequestOutput|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|GetConfigOutput|PortStatusMessage|EchoRequestMessage|EchoOutput|FlowRemovedMessage|PacketInMessage|GetAsyncOutput",
+          "failing_message_index": null,
+          "failing_message_type": "",
+          "legacy_result": [
+            "succeed",
+            "",
+            "None",
+            "",
+            "HelloMessage|GetFeaturesOutput|BarrierOutput|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|RoleRequestOutput|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|GetConfigOutput|PortStatusMessage|EchoRequestMessage|EchoOutput|FlowRemovedMessage|PacketInMessage|GetAsyncOutput"
+          ],
+          "normalized_exception_family": "none",
+          "parse_status": "success"
+        },
+        "ryu": {
+          "adapter_exception_detail": "",
+          "controller": "ryu",
+          "decoded_message_type": "OFPHello|OFPSwitchFeatures|OFPBarrierReply|OFPDescStatsReply|OFPMeterFeaturesStatsReply|OFPGroupFeaturesStatsReply|OFPPortDescStatsReply|OFPTableStatsReply|OFPRoleReply|OFPGroupDescStatsReply|OFPGroupStatsReply|OFPMeterConfigStatsReply|OFPMeterStatsReply|OFPFlowStatsReply|OFPPortStatsReply|OFPQueueStatsReply|OFPGetConfigReply|OFPPortStatus|OFPEchoRequest|OFPEchoReply|OFPFlowRemoved|OFPPacketIn|OFPGetAsyncReply",
+          "failing_message_index": null,
+          "failing_message_type": "",
+          "legacy_result": [
+            "succeed",
+            "",
+            "None",
+            "",
+            "OFPHello|OFPSwitchFeatures|OFPBarrierReply|OFPDescStatsReply|OFPMeterFeaturesStatsReply|OFPGroupFeaturesStatsReply|OFPPortDescStatsReply|OFPTableStatsReply|OFPRoleReply|OFPGroupDescStatsReply|OFPGroupStatsReply|OFPMeterConfigStatsReply|OFPMeterStatsReply|OFPFlowStatsReply|OFPPortStatsReply|OFPQueueStatsReply|OFPGetConfigReply|OFPPortStatus|OFPEchoRequest|OFPEchoReply|OFPFlowRemoved|OFPPacketIn|OFPGetAsyncReply"
+          ],
+          "normalized_exception_family": "none",
+          "parse_status": "success"
+        }
+      },
+      "discrepancy_predicate": "all_success",
+      "exception_families_diagnostic_only": true,
+      "parse_status_vector": {
+        "floodlight": "success",
+        "onos": "success",
+        "opendaylight": "success",
+        "ryu": "success"
+      },
+      "repeat": 2,
+      "selection_basis": "parse_status_vector_only"
+    }
+  ],
+  "duration_seconds": 1.770212,
+  "error": null,
+  "expected_predicate": "all_success",
+  "expected_result": "succeed",
+  "inputs": {
+    "floodlight": {
+      "path": "/home/ziyi/TDSC_DiffController_major_review/DiffController/DecoderGuider/openflowjtest-1.0-SNAPSHOT.jar",
+      "sha256": "1c2f3e5d77d9edef400cb04892e34f17a0f2f0a56005a05b21fa02344c76292b"
+    },
+    "jvm": {
+      "path": "/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/amd64/server/libjvm.so",
+      "sha256": "a9d67ebd1bf8974cf387108e5596e9f37df34346714d347eb64ec84ecf3a2238"
+    },
+    "onos": {
+      "path": "/home/ziyi/TDSC_DiffController_major_review/DiffController/DecoderGuider/onosopenflowtest-1.0-SNAPSHOT.jar",
+      "sha256": "9870e293ff5428f4622dd2964e5188010f30acc8060553213e604540926cef71"
+    },
+    "opendaylight": {
+      "path": "/home/ziyi/TDSC_DiffController_major_review/DiffController/DecoderGuider/odlopenflowtest-1.0-SNAPSHOT.jar",
+      "sha256": "7705be368312f9a191252289288a6ec26541eb930bb6063c9fb9ec6a323fe266"
+    },
+    "pcap": {
+      "path": "/home/ziyi/TDSC_DiffController_major_review/DiffController/DecoderGuider/of13_sequence.pcap",
+      "sha256": "e7ba4e6965c64d7f7d77c510a8e2036006ebb858f4f64af978bf635c67149cb8"
+    }
+  },
+  "normalized_vectors_sha256": "d9f23d3cc6183da19b62c9a0c4acd3174cd65e5fa2db4df8a064c6309822b171",
+  "records": [
+    {
+      "controller": "ryu",
+      "duration_seconds": 0.015251,
+      "repeat": 1,
+      "result": [
+        "succeed",
+        "",
+        null,
+        "",
+        "OFPHello|OFPSwitchFeatures|OFPBarrierReply|OFPDescStatsReply|OFPMeterFeaturesStatsReply|OFPGroupFeaturesStatsReply|OFPPortDescStatsReply|OFPTableStatsReply|OFPRoleReply|OFPGroupDescStatsReply|OFPGroupStatsReply|OFPMeterConfigStatsReply|OFPMeterStatsReply|OFPFlowStatsReply|OFPPortStatsReply|OFPQueueStatsReply|OFPGetConfigReply|OFPPortStatus|OFPEchoRequest|OFPEchoReply|OFPFlowRemoved|OFPPacketIn|OFPGetAsyncReply"
+      ]
+    },
+    {
+      "controller": "floodlight",
+      "duration_seconds": 0.497624,
+      "repeat": 1,
+      "result": [
+        "succeed",
+        "",
+        null,
+        "",
+        "OFHelloVer13|OFFeaturesReplyVer13|OFBarrierReplyVer13|OFDescStatsReplyVer13|OFMeterFeaturesStatsReplyVer13|OFGroupFeaturesStatsReplyVer13|OFPortDescStatsReplyVer13|OFTableStatsReplyVer13|OFRoleReplyVer13|OFGroupDescStatsReplyVer13|OFGroupStatsReplyVer13|OFMeterConfigStatsReplyVer13|OFMeterStatsReplyVer13|OFFlowStatsReplyVer13|OFPortStatsReplyVer13|OFQueueStatsReplyVer13|OFGetConfigReplyVer13|OFPortStatusVer13|OFEchoRequestVer13|OFEchoReplyVer13|OFFlowRemovedVer13|OFPacketInVer13|OFAsyncGetReplyVer13"
+      ]
+    },
+    {
+      "controller": "onos",
+      "duration_seconds": 0.015648,
+      "repeat": 1,
+      "result": [
+        "succeed",
+        "",
+        null,
+        "",
+        "OFHelloVer13|OFFeaturesReplyVer13|OFBarrierReplyVer13|OFDescStatsReplyVer13|OFMeterFeaturesStatsReplyVer13|OFGroupFeaturesStatsReplyVer13|OFPortDescStatsReplyVer13|OFTableStatsReplyVer13|OFRoleReplyVer13|OFGroupDescStatsReplyVer13|OFGroupStatsReplyVer13|OFMeterConfigStatsReplyVer13|OFMeterStatsReplyVer13|OFFlowStatsReplyVer13|OFPortStatsReplyVer13|OFQueueStatsReplyVer13|OFGetConfigReplyVer13|OFPortStatusVer13|OFEchoRequestVer13|OFEchoReplyVer13|OFFlowRemovedVer13|OFPacketInVer13|OFAsyncGetReplyVer13"
+      ]
+    },
+    {
+      "controller": "opendaylight",
+      "duration_seconds": 0.561476,
+      "repeat": 1,
+      "result": [
+        "succeed",
+        "",
+        null,
+        "",
+        "HelloMessage|GetFeaturesOutput|BarrierOutput|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|RoleRequestOutput|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|GetConfigOutput|PortStatusMessage|EchoRequestMessage|EchoOutput|FlowRemovedMessage|PacketInMessage|GetAsyncOutput"
+      ]
+    },
+    {
+      "controller": "ryu",
+      "duration_seconds": 0.012326,
+      "repeat": 2,
+      "result": [
+        "succeed",
+        "",
+        null,
+        "",
+        "OFPHello|OFPSwitchFeatures|OFPBarrierReply|OFPDescStatsReply|OFPMeterFeaturesStatsReply|OFPGroupFeaturesStatsReply|OFPPortDescStatsReply|OFPTableStatsReply|OFPRoleReply|OFPGroupDescStatsReply|OFPGroupStatsReply|OFPMeterConfigStatsReply|OFPMeterStatsReply|OFPFlowStatsReply|OFPPortStatsReply|OFPQueueStatsReply|OFPGetConfigReply|OFPPortStatus|OFPEchoRequest|OFPEchoReply|OFPFlowRemoved|OFPPacketIn|OFPGetAsyncReply"
+      ]
+    },
+    {
+      "controller": "floodlight",
+      "duration_seconds": 0.033316,
+      "repeat": 2,
+      "result": [
+        "succeed",
+        "",
+        null,
+        "",
+        "OFHelloVer13|OFFeaturesReplyVer13|OFBarrierReplyVer13|OFDescStatsReplyVer13|OFMeterFeaturesStatsReplyVer13|OFGroupFeaturesStatsReplyVer13|OFPortDescStatsReplyVer13|OFTableStatsReplyVer13|OFRoleReplyVer13|OFGroupDescStatsReplyVer13|OFGroupStatsReplyVer13|OFMeterConfigStatsReplyVer13|OFMeterStatsReplyVer13|OFFlowStatsReplyVer13|OFPortStatsReplyVer13|OFQueueStatsReplyVer13|OFGetConfigReplyVer13|OFPortStatusVer13|OFEchoRequestVer13|OFEchoReplyVer13|OFFlowRemovedVer13|OFPacketInVer13|OFAsyncGetReplyVer13"
+      ]
+    },
+    {
+      "controller": "onos",
+      "duration_seconds": 0.034465,
+      "repeat": 2,
+      "result": [
+        "succeed",
+        "",
+        null,
+        "",
+        "OFHelloVer13|OFFeaturesReplyVer13|OFBarrierReplyVer13|OFDescStatsReplyVer13|OFMeterFeaturesStatsReplyVer13|OFGroupFeaturesStatsReplyVer13|OFPortDescStatsReplyVer13|OFTableStatsReplyVer13|OFRoleReplyVer13|OFGroupDescStatsReplyVer13|OFGroupStatsReplyVer13|OFMeterConfigStatsReplyVer13|OFMeterStatsReplyVer13|OFFlowStatsReplyVer13|OFPortStatsReplyVer13|OFQueueStatsReplyVer13|OFGetConfigReplyVer13|OFPortStatusVer13|OFEchoRequestVer13|OFEchoReplyVer13|OFFlowRemovedVer13|OFPacketInVer13|OFAsyncGetReplyVer13"
+      ]
+    },
+    {
+      "controller": "opendaylight",
+      "duration_seconds": 0.041409,
+      "repeat": 2,
+      "result": [
+        "succeed",
+        "",
+        null,
+        "",
+        "HelloMessage|GetFeaturesOutput|BarrierOutput|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|RoleRequestOutput|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|MultipartReplyMessage|GetConfigOutput|PortStatusMessage|EchoRequestMessage|EchoOutput|FlowRemovedMessage|PacketInMessage|GetAsyncOutput"
+      ]
+    }
+  ],
+  "repeats": 2,
+  "schema_version": 2,
+  "started_at": "2026-08-04T13:40:30Z",
+  "status": "passed",
+  "strategy": "[0,of_aggregate_stats_reply,*,DELAY,s=1]"
+}

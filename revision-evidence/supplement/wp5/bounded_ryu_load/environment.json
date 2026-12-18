@@ -1,0 +1,50 @@
+{
+  "captured_utc": "2026-08-04T14:44:01Z",
+  "docker_version": {
+    "argv": [
+      "docker",
+      "version"
+    ],
+    "command": "docker version",
+    "output": "Client:\n Version:           26.1.3\n API version:       1.45\n Go version:        go1.22.2\n Git commit:        26.1.3-0ubuntu1~20.04.1\n Built:             Mon Oct 14 22:06:01 2024\n OS/Arch:           linux/amd64\n Context:           default\n\nServer:\n Engine:\n  Version:          26.1.3\n  API version:      1.45 (minimum version 1.24)\n  Go version:       go1.22.2\n  Git commit:       26.1.3-0ubuntu1~20.04.1\n  Built:            Mon Oct 14 22:06:01 2024\n  OS/Arch:          linux/amd64\n  Experimental:     false\n containerd:\n  Version:          1.7.24\n  GitCommit:        \n runc:\n  Version:          1.1.12-0ubuntu2~20.04.1\n  GitCommit:        \n docker-init:\n  Version:          0.19.0\n  GitCommit:",
+    "returncode": 0
+  },
+  "hping3_version": {
+    "argv": [
+      "/usr/sbin/hping3",
+      "--version"
+    ],
+    "command": "/usr/sbin/hping3 --version",
+    "output": "hping3 version 3.0.0-alpha-2 ($Id: release.h,v 1.4 2004/04/09 23:38:56 antirez Exp $)\nThis binary is TCL scripting capable",
+    "returncode": 0
+  },
+  "loopback_bindings": {
+    "16653": [
+      {
+        "HostIp": "127.0.0.1",
+        "HostPort": "16653"
+      }
+    ],
+    "18080": [
+      {
+        "HostIp": "127.0.0.1",
+        "HostPort": "18080"
+      }
+    ]
+  },
+  "platform": "Linux-5.15.0-67-generic-x86_64-with-glibc2.29",
+  "python": "3.8.10 (default, Mar 18 2025, 20:04:55)  [GCC 9.4.0]",
+  "script_sha256": "fd450a4ca4acac3fedf83fcb3f501029f152e03ae3c3b45858ee2641f47637df",
+  "workspace_git": {
+    "argv": [
+      "git",
+      "-C",
+      "/home/ziyi/TDSC_DiffController_major_review",
+      "rev-parse",
+      "HEAD"
+    ],
+    "command": "git -C /home/ziyi/TDSC_DiffController_major_review rev-parse HEAD",
+    "output": "fatal: not a git repository (or any of the parent directories): .git",
+    "returncode": 128
+  }
+}
